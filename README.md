@@ -70,9 +70,9 @@ Where your money goes: Pro pays for the service that unlocks your saves, and it 
 
 ## Ped models <sup>coming soon</sup>
 
-Play the story as someone else: Mandy, Vicki and more. Ped models are a separate add-on next to Pro.
+Play the story as someone else: Mandy, Vicki and more. Ped models are a separate add-on next to Pro: one price for all of them.
 
-**Ped models, $25.** They are not in Marea yet; this page will say so when they are.
+**All ped models, $25.** They are not in Marea yet; this page will say so when they are.
 
 ## Get it
 
