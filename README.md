@@ -38,6 +38,11 @@ Everything you need to make a story save your own. No account and no ads.
 | **Wardrobe** | Thousands of clothes and ready-made outfits for Lucia and Jason. |
 | **PS5 transfer** | Marea fetches your save from the PS5 and sends it back when you are done. |
 
+<p align="center">
+  <img src="assets/garage.jpg" width="49%" alt="The Garage: the vehicles in the save, with a picture, licence plate and model for the one picked">
+  <img src="assets/wardrobe.jpg" width="49%" alt="The Wardrobe: the clothes worn now and a gallery of clothes to pick from">
+</p>
+
 ## Marea Pro
 
 The kind of extras a big studio would sell you piece by piece, for far more. Here, one key unlocks all three, and it keeps Marea going.
@@ -48,15 +53,26 @@ The kind of extras a big studio would sell you piece by piece, for far more. Her
 | **Police vehicles** | Patrol cars for your garage, and a police look for cars you already own. |
 | **Unlocks** | Shooting range medals, full stats and skills, physique and profile. |
 
-**One key, $25 or €25.** It works on two PCs and you can move it to another whenever you like. Everything that is free today stays free.
+**One key, $10.** It works on two PCs and you can move it to another whenever you like. Everything that is free today stays free.
 
 Where your money goes: Pro pays for the service that unlocks your saves, and it buys us a cup of coffee for the work. That is all of it, and it means a lot.
+
+<p align="center">
+  <img src="assets/finishes.jpg" width="49%" alt="The Armory on the Finishes tab: named finishes and gold plating for a pistol">
+  <img src="assets/police.jpg" width="49%" alt="Adding a vehicle on the Police tab: patrol cars and police looks to pick from">
+</p>
 
 <p align="center">
   <img src="assets/ingame-police.jpg" width="860" alt="Two sports cars with a police look at night, built in Marea and driven in the game">
 </p>
 
 <p align="center"><sub>Built in Marea, driven in the game.</sub></p>
+
+## Ped models <sup>coming soon</sup>
+
+Play the story as someone else: Mandy, Vicki and more. Ped models are a separate add-on next to Pro.
+
+**Ped models, $25.** They are not in Marea yet; this page will say so when they are.
 
 ## Get it
 
