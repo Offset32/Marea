@@ -25,37 +25,24 @@
   <img src="assets/main.jpg" width="860" alt="Marea's main screen: skills, cash on hand and bank balance, with buttons for the Garage, Armory, Wardrobe and Unlocks">
 </p>
 
-## The essentials, free
+## Everything in the editor, free
 
-Everything you need to make a story save your own. No account and no ads.
+Cash, bank, garage, police vehicles, armory, weapon finishes, wardrobe, unlocks, ped models and PS5 transfer are all included for free, with no account and no ads.
 
 | | |
 |---|---|
-| **Cash** | Set the money you carry. |
-| **Bank** | Set the balance of your accounts. |
-| **Garage** | Add vehicles and change the ones you own. |
-| **Armory** | Pick your weapons and fit them with the parts you like. |
+| **Cash & Bank** | Set the money you carry and top up your Buckme accounts. |
+| **Garage & Police** | Add vehicles from a picture catalog, patrol cars, and police looks. |
+| **Armory & Finishes** | Pick your weapons, parts, named finishes, camos, and gold plating. |
 | **Wardrobe** | Thousands of clothes and ready-made outfits for Lucia and Jason. |
+| **Unlocks** | Shooting range medals, max stats and skills, physique, and criminal profile. |
+| **Ped models** | Play as Mandy in your own save, and switch back to Lucia any time. |
 | **PS5 transfer** | Marea fetches your save from the PS5 and sends it back when you are done. |
 
 <p align="center">
   <img src="assets/garage.jpg" width="49%" alt="The Garage: the vehicles in the save, with a picture, licence plate and model for the one picked">
   <img src="assets/wardrobe.jpg" width="49%" alt="The Wardrobe: the clothes worn now and a gallery of clothes to pick from">
 </p>
-
-## Marea Pro
-
-The kind of extras a big studio would sell you piece by piece, for far more. Here, one key unlocks all three, and it keeps Marea going.
-
-| | |
-|---|---|
-| **Weapon finishes** | Named finishes, camos and gold plating for the weapons you carry. |
-| **Police vehicles** | Patrol cars for your garage, and a police look for cars you already own. |
-| **Unlocks** | Shooting range medals, full stats and skills, physique and profile. |
-
-**One key, $10.** It works on two PCs and you can move it to another whenever you like. Everything that is free today stays free.
-
-Where your money goes: Pro pays for the service that unlocks your saves, and it buys us a cup of coffee for the work. That is all of it, and it means a lot.
 
 <p align="center">
   <img src="assets/finishes.jpg" width="49%" alt="The Armory on the Finishes tab: named finishes and gold plating for a pistol">
@@ -68,16 +55,23 @@ Where your money goes: Pro pays for the service that unlocks your saves, and it 
 
 <p align="center"><sub>Built in Marea, driven in the game.</sub></p>
 
-## Ped models <sup>coming soon</sup>
+## Ped models
 
-Play the story as someone else: Mandy, Vicki and more. Ped models are a separate add-on next to Pro: one price for all of them.
+Step into the story as someone else. The first ped model is **Mandy**: swap Lucia to Mandy under Unlocks → Ped models, in your own save, and keep your story progress, money, garage, armory and wardrobe. Restore Lucia with one click.
 
-**All ped models, $25.** They are not in Marea yet; this page will say so when they are.
+More ped models are on the way, and they are free too.
+
+## Support Marea
+
+Marea is free to use, with no paywalls. If you want to help cover the cloud service that unlocks your saves and keep development going, use the Donate button in the app.
 
 ## Get it
 
-1. Download **Marea.exe** from the [latest release](https://github.com/Offset32/Marea/releases/latest).
-2. Run it. There is nothing to install.
+1. Download **Marea.exe** from the [latest release](https://github.com/Offset32/Marea/releases/latest). There is nothing to install.
+2. Run it and click **Get save from PS5**. Your PC and PS5 need to be on the same home network.
+3. Make your edits and click **Save**. Marea sends the save back to your PS5.
+
+Marea needs an internet connection, and it keeps a backup of your save every time you save.
 
 This page holds the releases of Marea. Questions and ideas are welcome under [Issues](https://github.com/Offset32/Marea/issues).
 
