@@ -1,84 +1,59 @@
 <p align="center">
-  <img src="assets/marea.svg" width="96" height="96" alt="Marea">
-</p>
-
-<h1 align="center">Marea</h1>
-
-<p align="center"><em>Your story save, your way.</em></p>
-
-<p align="center">
-  A small Windows companion for your GTA VI story save on PS5.<br>
-  Set your money, fill the garage, pick your weapons and outfits, then get back to playing.
+  <img src="assets/readme/marea.svg" width="100%" alt="Marea Save Editor">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><strong>Download for Windows</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://marea.offset32.com/">Website</a>
-  &nbsp;·&nbsp;
-  <a href="https://offset32.com/">Offset32</a>
-</p>
-
-<p align="center"><sub>Free &nbsp;·&nbsp; Windows 10 and 11 &nbsp;·&nbsp; One file, nothing to install</sub></p>
-
-<p align="center">
-  <img src="assets/main.jpg" width="860" alt="Marea's main screen: skills, cash on hand and bank balance, with buttons for the Garage, Armory, Wardrobe and Unlocks">
-</p>
-
-## Everything in the editor, free
-
-Cash, bank, garage, police vehicles, armory, weapon finishes, wardrobe, unlocks, ped models and PS5 transfer are all included for free, with no account and no ads.
-
-| | |
-|---|---|
-| **Cash & Bank** | Set the money you carry and top up your Buckme accounts. |
-| **Garage & Police** | Add vehicles from a picture catalog, patrol cars, and police looks. |
-| **Armory & Finishes** | Pick your weapons, parts, named finishes, camos, and gold plating. |
-| **Wardrobe** | Thousands of clothes and ready-made outfits for Lucia and Jason. |
-| **Unlocks** | Shooting range medals, max stats and skills, physique, and criminal profile. |
-| **Ped models** | Play as Mandy in your own save, and switch back to Lucia any time. |
-| **PS5 transfer** | Marea fetches your save from the PS5 and sends it back when you are done. |
-
-<p align="center">
-  <img src="assets/garage.jpg" width="49%" alt="The Garage: the vehicles in the save, with a picture, licence plate and model for the one picked">
-  <img src="assets/wardrobe.jpg" width="49%" alt="The Wardrobe: the clothes worn now and a gallery of clothes to pick from">
+  <strong>A free Windows editor for GTA VI story saves on PS5.</strong><br>
+  Customize Lucia and Jason, build your garage, and send your save back to the console.
 </p>
 
 <p align="center">
-  <img src="assets/finishes.jpg" width="49%" alt="The Armory on the Finishes tab: named finishes and gold plating for a pistol">
-  <img src="assets/police.jpg" width="49%" alt="Adding a vehicle on the Police tab: patrol cars and police looks to pick from">
+  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><img src="assets/readme/download.svg" width="236" alt="Download Marea.exe for Windows"></a>
+  &nbsp;
+  <a href="https://github.com/Offset32/Marea/releases/latest"><img src="assets/readme/notes.svg" width="157" alt="Release notes and SHA-256 checksum"></a>
 </p>
+
+<p align="center"><sub>Windows 10/11 x64 &nbsp; · &nbsp; Portable &nbsp; · &nbsp; Internet&nbsp;required</sub></p>
 
 <p align="center">
-  <img src="assets/ingame-police.jpg" width="860" alt="Two sports cars with a police look at night, built in Marea and driven in the game">
+  <a href="assets/readme/garage.jpg"><img src="assets/readme/garage.jpg" width="49%" alt="Garage with vehicle customization, radio stations and the Make bulletproof option"></a>
+  <a href="assets/readme/wardrobe.jpg"><img src="assets/readme/wardrobe.jpg" width="49%" alt="Wardrobe with Lucia’s saved outfits and clothing grid"></a>
 </p>
 
-<p align="center"><sub>Built in Marea, driven in the game.</sub></p>
+<p align="center"><a href="https://marea.offset32.com/#screenshots">Explore the screenshot gallery →</a></p>
 
-## Ped models
+## Your first edit
 
-Step into the story as someone else. The first ped model is **Mandy**: swap Lucia to Mandy under Unlocks → Ped models, in your own save, and keep your story progress, money, garage, armory and wardrobe. Restore Lucia with one click.
+1. **Back up your save.** Choose a spare manual slot, then run [Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe). No installation needed.
+2. **Choose a save.** Select **Get save from PS5** with your PC and console on the same network. Sign in to GarlicSaves when prompted. For a decrypted SARC file, use the folder button instead.
+3. **Save your changes.** Choose **Save & send** for PS5 or **Save changes** for a local file. On your console, open **Load Game** and select the slot you edited.
 
-More ped models are on the way, and they are free too.
+Marea processes saves online. You only need a GarlicSaves account for PS5 transfers.
 
-## Support Marea
+## Inside Marea
 
-Marea is free to use, with no paywalls. If you want to help cover the cloud service that unlocks your saves and keep development going, use the Donate button in the app.
+<p><img src="assets/readme/garage.svg" width="32" align="middle" alt=""> &nbsp; <strong>Garage</strong> &nbsp; Choose a vehicle and radio station, or try <em>Make bulletproof</em> in Experimental mode.</p>
 
-## Get it
+<p><img src="assets/readme/wardrobe.svg" width="32" align="middle" alt=""> &nbsp; <strong>Wardrobe</strong> &nbsp; Search 5,311 clothing items and build outfits from 397 presets.</p>
 
-1. Download **Marea.exe** from the [latest release](https://github.com/Offset32/Marea/releases/latest). There is nothing to install.
-2. Run it and click **Get save from PS5**. Your PC and PS5 need to be on the same home network.
-3. Make your edits and click **Save**. Marea sends the save back to your PS5.
+<p><img src="assets/readme/characters.svg" width="32" align="middle" alt=""> &nbsp; <strong>Characters</strong> &nbsp; Choose from 4,647 NPC options for Lucia and Jason, or restore their looks.</p>
 
-Marea needs an internet connection, and it keeps a backup of your save every time you save.
+<p><img src="assets/readme/stats.svg" width="32" align="middle" alt=""> &nbsp; <strong>Stats &amp; unlocks</strong> &nbsp; Adjust skills, physique, shooting range medals, and your criminal profile.</p>
 
-This page holds the releases of Marea. Questions and ideas are welcome under [Issues](https://github.com/Offset32/Marea/issues).
+<p><img src="assets/readme/wallet.svg" width="32" align="middle" alt=""> &nbsp; <strong>Cash &amp; bank</strong> &nbsp; Set cash on hand and adjust your Buckme checking and savings balances.</p>
+
+<p><img src="assets/readme/armory.svg" width="32" align="middle" alt=""> &nbsp; <strong>Armory</strong> &nbsp; Browse the in-game collection, finishes, and camos.</p>
+
+## Updates and support
+
+Choose **Updates** on the opening screen to install a new version. Marea verifies the download and backs up the previous version.
+
+[Website](https://marea.offset32.com/) &nbsp; · &nbsp; [Discord](https://discord.gg/mhE7ta8Wx8) &nbsp; · &nbsp; [Report an issue](https://github.com/Offset32/Marea/issues)
 
 ---
 
 <p align="center"><sub>
-  Made by <a href="https://offset32.com/">Offset32</a> · © 2026 Offset32<br>
-  Marea is an unofficial companion and is not made or endorsed by Rockstar Games or Take-Two Interactive.<br>
-  Grand Theft Auto, GTA VI and GTA 6 are trademarks of Take-Two Interactive. All other names belong to their owners.
+  Made by <a href="https://offset32.com/">Offset32</a><br>
+  Marea is an unofficial fan project. Rockstar Games and Take-Two Interactive do not endorse it.<br>
+  Grand Theft Auto, GTA VI and GTA 6 are trademarks of Take-Two Interactive.
 </sub></p>

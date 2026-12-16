@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="name">
+  <title id="name">Marea Save Editor</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#181c3b"/><stop offset=".29" stop-color="#68568c"/>
+      <stop offset=".53" stop-color="#c47899"/><stop offset=".73" stop-color="#ffa486"/><stop offset="1" stop-color="#ffbf92"/>
+    </linearGradient>
+    <linearGradient id="dusk">
+      <stop stop-color="#0e101d"/><stop offset=".29" stop-color="#10121f"/>
+      <stop offset=".45" stop-color="#13152b" stop-opacity=".94"/><stop offset=".67" stop-color="#241e44" stop-opacity=".21"/>
+      <stop offset=".78" stop-color="#39284e" stop-opacity="0"/><stop offset="1" stop-color="#211932" stop-opacity=".44"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#574778"/><stop offset=".28" stop-color="#393453"/><stop offset="1" stop-color="#111525"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffebae"/><stop offset=".58" stop-color="#ffc38d"/><stop offset="1" stop-color="#ff8d8e"/>
+    </linearGradient>
+    <radialGradient id="light"><stop stop-color="#ffac85" stop-opacity=".83"/><stop offset="1" stop-color="#ff9f91" stop-opacity="0"/></radialGradient>
+    <radialGradient id="afterglow"><stop stop-color="#ffa58d" stop-opacity=".88"/><stop offset="1" stop-color="#fc6597" stop-opacity="0"/></radialGradient>
+    <path id="frond" d="M0 0Q31-39 77-24Q98-17 108 3Q96-9 85-10L89-5 78-11 80-5 72-12 73-6 66-13 68-4 60-13 60-6 55-13 52-5 50-12 44-3 45-11 38-4 39-10 30-2 32-8 22-1 24-7Q13-3 0 0"/>
+    <g id="crown" fill="#121326">
+      <use href="#frond" transform="rotate(-52) scale(.71 .84)"/>
+      <use href="#frond" transform="rotate(-16) scale(.94 .9)"/>
+      <use href="#frond" transform="rotate(19) scale(.97 .83)"/>
+      <use href="#frond" transform="rotate(50) scale(.8 .9)"/>
+      <use href="#frond" transform="rotate(86) scale(.58 .6)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(-32) scale(.84 .72)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(4) scale(1.05 1)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(33) scale(.82 .9)"/>
+      <use href="#frond" transform="scale(-1 1) rotate(69) scale(.62 .8)"/>
+    </g>
+    <clipPath id="frame"><rect width="1200" height="300" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v300H0z"/>
+    <ellipse cx="929" cy="174" rx="237" ry="182" fill="url(#light)"/>
+    <circle cx="929" cy="169" r="67" fill="url(#sun)"/>
+    <g fill="#ffc7b6" opacity=".39">
+      <path d="M695 91l86-4 37 2 33 4zM790 73l51-4 39 3zM955 110l81-6 56 7zM841 148l45-4 55 4z"/>
+      <path d="M758 133l83-3 62 3zM922 164l111-5 76 5zM1003 77l118-6 64 6z"/>
+    </g>
+    <path fill="#614b71" opacity=".68" d="M508 204v-64h68v-30h42v44h43v-21h41v25h55v-31h17v27h23v-35h14v41h9v-13h12v29h8v-20h17v28h19v-12h14v6h6v-12h11v18h15v-5h19v11h17v-6h10v-14h14v13h19v-27h13v30h10v-48h12v38h13v-49h14v54h30v-55h27v38h13v-10h41v54z"/>
+    <path fill="#352e51" d="M527 207v-58h57v-45h19v-5h14V83h2v16h19v7h7v53h8v-35h22v53h16v-70h6v-6h20v7h3v74h13v-21h10v-20h18v34h16v-45h4v-6h15v6h4v52h6v-9h21v19h15v-9h14v15h16v-7h17v7h16v-5h8v12h72v-12h17v-14h15v15h9v-25h10v-8h8v-14h2v14h9v8h9v-39h22v54h6v-13h16v7h6v-26h19v32h29v-57h44v83z"/>
+    <path fill="#231f3c" d="M508 208v-66h44v15h85v-17h11v14h23v-4h14v37h9v-14h8v9h24v-17h14v13h14v-20h18v32h18v-29h29v22h16v13h26v-5h15v10h25v-4h4v7h66v-3h14v-4h32v-8h9v2h12v-8h40v-13h15v-20h23v29h14v-21h61v50z"/>
+    <g fill="none" stroke="#ffc2a7" stroke-width="2" opacity=".73">
+      <path d="M697 114h14m-14 7h3m8 0h3m-14 9h3m8 4h3m-14 11h7m-7 9h3m8 4h3M743 147h8m-8 6h3m36-16h10m-10 5h4m-4 7h2m5 3h4m-11 5h3M795 169h19m-19 6h5m5 0h3m-13 6h4m-4 5h5m9 0h5M759 166h5m-5 12h3m66 11h3m23 6h3m137-2h6m38-18h4m6-4h3m-3 7h3m21-40h13m-13 11h4m5 6h4m-13 5h3m-3 9h3"/>
+      <path stroke="#79cfc9" d="M692 109h23M778 131h21M802 164h13M722 189h4m17-2h5m117 10h6m210-72h7"/>
+    </g>
+    <path fill="url(#sea)" d="M0 208h1200v92H0z"/>
+    <ellipse cx="929" cy="212" rx="162" ry="37" fill="url(#afterglow)"/>
+    <g stroke="#ffc397" fill="none" stroke-linecap="round">
+      <path stroke-width="1.8" d="M894 209h75m-58 4h35m-44 4h56m-61 4h16m5 0h23m-37 5h40m-23 5h39"/>
+      <path opacity=".67" d="M891 213h9m65 4h8m-17 8h11m-78 7h22m5 4h25m-41 5h32m8-1h15m-38 7h41m-55 7h21m15 4h7m-27 4h16m-34 7h15m12 6h19"/>
+    </g>
+    <g stroke="#b09cd9" opacity=".45">
+      <path d="M595 215h104m83 1h58m-14 8h42m-43 12h-42m-53-5h38m-124 16h72m111 5h54m-104 15h38m201-48h49m-27 7h71m-55 9h68m-93 13h26m-86 11h58m-30 20h70M744 219h24m88 0h18m-170 42h56m94 21h29"/>
+    </g>
+    <path fill="url(#dusk)" d="M0 0h1200v300H0z"/>
+    <g fill="#fbdec8" opacity=".76">
+      <circle cx="501" cy="69" r="1.4"/><circle cx="590" cy="40" r="1"/><circle cx="664" cy="67" r="1.8"/><circle cx="710" cy="28" r="1"/>
+      <circle cx="756" cy="60" r="1.3"/><circle cx="831" cy="35" r="1"/><circle cx="952" cy="59" r="1.2"/><circle cx="970" cy="36" r="1.7"/>
+      <path d="M869 43l1.5 6 6 1.5-6 1.5-1.5 6-1.5-6-6-1.5 6-1.5z"/>
+    </g>
+    <path fill="none" stroke="#392947" stroke-width="2.1" stroke-linecap="round" d="M834 105q7-2 11 4 3-7 10-7m7-13q5-1 8 3 2-5 7-5"/>
+    <path fill="#121326" d="M1092 296q-1-133-43-210l5-3q46 83 53 212zm56 0q-19-104 7-165h4q-18 65 1 165z"/>
+    <use href="#crown" transform="translate(1051 85) rotate(-8) scale(.9)"/>
+    <use href="#crown" transform="translate(1157 132) rotate(12) scale(.715)"/>
+    <path fill="#111223" d="M804 300q121-11 196-21l10-7 16 1 13-7 21-1 3-4 18 2 17-11 37-1 10-8 12-1 10-9 33-5v72z"/>
+    <path fill="#111223" d="M1117 260q-10-19-24-21 17-2 25 10-1-18 8-24-4 15-1 19 8-15 19-17-10 9-11 19 12-9 27-6l-24 13z"/>
+  </g>
+  <g transform="translate(22 53) scale(3.05)">
+    <rect x="17" y="12" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="22" y="12" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="37" y="12" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="42" y="12" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="12" y="17" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="27" y="17" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="32" y="17" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="47" y="17" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="22" y="22" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="27" y="22" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="32" y="22" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="37" y="22" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="17" y="27" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="27" y="27" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="32" y="27" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="42" y="27" width="4.2" height="4.2" rx="0.7" fill="#5dcaa5"/>
+  <rect x="27" y="32" width="4.2" height="4.2" rx="0.7" fill="#ff5fa2"/>
+  <rect x="32" y="37" width="4.2" height="4.2" rx="0.7" fill="#ff5fa2"/>
+  <rect x="32" y="42" width="4.2" height="4.2" rx="0.7" fill="#ff5fa2"/>
+  <rect x="22" y="47" width="4.2" height="4.2" rx="0.7" fill="#a78bfa"/>
+  <rect x="27" y="47" width="4.2" height="4.2" rx="0.7" fill="#a78bfa"/>
+  <rect x="32" y="47" width="4.2" height="4.2" rx="0.7" fill="#a78bfa"/>
+  <rect x="37" y="47" width="4.2" height="4.2" rx="0.7" fill="#a78bfa"/>
+  <rect x="42" y="47" width="4.2" height="4.2" rx="0.7" fill="#a78bfa"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="220" y="170" font-weight="700" font-size="108" letter-spacing="-6" fill="#faf8ff">Marea</text>
+    <text x="228" y="207" font-weight="600" font-size="20" letter-spacing="7.5" fill="#b9bfd7">SAVE EDITOR</text>
+  </g>
+</svg>
