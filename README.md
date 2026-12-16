@@ -1,85 +1,137 @@
 <p align="center">
-  <img src="assets/readme/marea.svg" width="100%" alt="Marea Save Editor">
+  <a href="https://marea.offset32.com/"><img src="assets/readme/marea.svg" width="100%" alt="Marea — GTA VI Save Editor"></a>
 </p>
 
 <p align="center">
-  <strong>A free Windows editor for GTA VI story saves on PS5.</strong><br>
-  Try on an outfit, repaint your car in 3D and share the build with other players.
+  <strong>A free GTA 6 save editor for PS5 story mode.</strong><br>
+  Swap character models, try on outfits in 3D and share custom cars.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><img src="assets/readme/download.svg" width="236" alt="Download Marea.exe for Windows"></a>
+  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><img src="assets/readme/download.svg" width="164" alt="Download Marea.exe for Windows"></a>
   &nbsp;
-  <a href="https://github.com/Offset32/Marea/releases/latest"><img src="assets/readme/notes.svg" width="157" alt="Release notes and SHA-256 checksum"></a>
+  <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
+  <br>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.5">v0.8.5</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
-
-<p align="center"><sub>v0.8.5 &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; 168.4 MB &nbsp; · &nbsp; Portable &nbsp; · &nbsp; Internet required</sub></p>
 
 <p align="center">
-  <a href="https://marea.offset32.com/guides/garage/"><img src="https://marea.offset32.com/img/editor/garage-1600.webp" width="49%" alt="3D Garage with a Formula Red Thrax and the paint palette"></a>
-  <a href="https://marea.offset32.com/guides/wardrobe/"><img src="https://marea.offset32.com/img/editor/clothes-1600.webp" width="49%" alt="Wardrobe Studio with Lucia’s outfit and the NPC clothing catalog"></a>
+  <a href="#start">Quick start</a> &nbsp;·&nbsp;
+  <a href="#studio">3D Studio</a> &nbsp;·&nbsp;
+  <a href="#sharing">Sharing</a> &nbsp;·&nbsp;
+  <a href="#progress">Unlocks</a>
 </p>
 
-<p align="center"><a href="CHANGELOG.md">What’s new in 0.8.5</a> &nbsp; · &nbsp; <a href="https://marea.offset32.com/#gallery">All 22 screenshots</a> &nbsp; · &nbsp; <a href="https://marea.offset32.com/#guides">Editor guides</a></p>
-
-## Your first edit
-
-1. **Back up your story save.** Make a spare manual save on PS5. Keep the original slot untouched.
-2. **Open Marea.exe.** No installer is needed. If you already have Marea, select **Updates → Download & install → Restart now** on the opening screen.
-3. **Choose a save.** Select **Get save from PS5** with your PC and console on the same network. Sign in to GarlicSaves when prompted. For decrypted SARC files, choose **Open file** or **Open folder** and check the slot and date.
-4. **Review and save.** Choose **Save & send** for a console transfer or **Save changes** for a local file. On PS5, select the edited slot under **Load Game**.
-
-Marea processes saves online. You only need GarlicSaves for console transfers. Reopening a saved local copy avoids another GarlicSaves job before you send it back. If you’ve played further on the console, check that you have the right copy.
-
-[PS5 transfer and local file guide →](https://marea.offset32.com/guides/ps5-saves/)
-
-## Build in 3D
-
-**[Wardrobe Studio](https://marea.offset32.com/guides/wardrobe/)**
-
-Click a piece to try it on. Click it again to remove it. Compare colors, favorite individual variants and browse grouped presets or NPC clothing. Choose **Apply outfit** to keep a look in one of ten saved slots for each character.
-
-**[3D Garage](https://marea.offset32.com/guides/garage/)**
-
-Rotate and zoom a car, then compare primary and secondary paint. Browse grouped models, police variants and conversions. Adjust plates and radio stations, or try **Make bulletproof** in Experimental mode. Newly added cars include trunk storage on 155 supported models.
-
-Extra 3D detail downloads on first use and stays cached on your PC. Paint, fit and model details can differ in game.
-
-## Share a build
+## <a name="peds"><img src="assets/readme/characters.svg" width="29" align="absmiddle" alt=""></a> Ped changer and NPCs
 
 <p align="center">
-  <a href="https://marea.offset32.com/guides/community-xml/"><img src="https://marea.offset32.com/img/editor/community-1600.webp" width="78%" alt="Community car builds sorted by newest with a 3D preview, likes and post numbers"></a>
+  <a href="https://marea.offset32.com/img/editor/characters-2360.webp"><img src="assets/readme/characters.webp" width="49%" alt="Ped models in Unlocks, with character portraits, outfit choices and search by name, role or ID"></a>
+  <a href="https://marea.offset32.com/img/editor/clothes-2360.webp"><img src="assets/readme/clothes.webp" width="49%" alt="Lucia in Wardrobe Studio with individual NPC shirts grouped by design and color"></a>
 </p>
 
-**Community** lets you publish a car or an outfit with a title and optional display name. Your save file and custom plate text stay out of the post. Browse **Newest** or **Most popular**, like a build, find a friend’s post by number and queue it for a free slot. Manage your posts under **My posts**.
+**Swap models · Unlocks → Ped models**<br>Choose Lucia or Jason and enable **Experimental NPC swaps**. Search **4,647 NPC options** across both characters by name, role or ID. Browse story characters, police, crews, bosses and costumes. Choose a variant, select **Use** and save. Switch back with **Restore Lucia** or **Restore Jason**.
 
-**XML** lets you exchange individual builds directly from Garage or Wardrobe. Choose **Marea only** for a local file, or **Game hashes** for compatible Thunderkid XML. Hash conversion uses the online service. Review any skipped entries before importing.
+**Borrow clothes · Wardrobe → NPCs**<br>Keep your character and search by name or job. Choose **Outfits** for a complete look or **Pieces** for a single item. There are **30,233 clothing combinations** from 2,377 NPC sources.
 
-[Community and XML guide →](https://marea.offset32.com/guides/community-xml/)
+**Change appearance · Unlocks → Character looks**<br>Change hairstyles and hair color or add body art. The [33 body controls](https://marea.offset32.com/img/editor/body-2360.webp) across Lucia and Jason adjust shape, weight and muscle without changing skill stats.
 
-## More inside Marea
+> [!NOTE]
+> Try experimental edits in a spare save. NPC swaps can affect story scenes, and clothing may clip or disappear. After a swap, restore the original character, save and reopen the file to use body sliders.
 
-| Area | What you can edit |
+## <a name="studio"><img src="assets/readme/studio.svg" width="29" align="absmiddle" alt=""></a> 3D Studio
+
+<p align="center">
+  <a href="https://marea.offset32.com/img/editor/jason-2360.webp"><img src="assets/readme/jason.webp" width="49%" alt="Jason’s outfit in Studio with a live mannequin, saved slot and clothing catalog"></a>
+  <a href="https://marea.offset32.com/img/editor/garage-2360.webp"><img src="assets/readme/garage.webp" width="49%" alt="A Formula Red Truffade Thrax with the primary and secondary paint palette in 3D Garage"></a>
+</p>
+
+### [Wardrobe Studio](https://marea.offset32.com/guides/wardrobe/)
+
+- Search by design, color or category in grid or list view. Favorite individual variants or start with one of **397 presets**.
+- Click a piece to try it on. Click again to remove it. Rotate and zoom, then choose **Apply outfit** when the layers look right.
+- Keep **10 saved outfits per character** separate from the clothes worn now. Save reusable templates, set the worn mask and fill the three mask wheel slots.
+
+### [3D Garage](https://marea.offset32.com/guides/garage/)
+
+- Browse cars, bikes, boats and aircraft by picture. Open a model to compare versions, police liveries and conversions, or try the golden car build.
+- Rotate the preview, hover over primary and secondary paint colors and click to apply. Edit compatible parts, plate text and the radio station.
+- Add a vehicle and order it from the in-game phone. New vehicles get trunk storage on **155 supported models**. Existing trunks stay unchanged.
+- Experimental options include **Make bulletproof**, keeping eligible stolen cars, swapping models and repairing mismatched tuning parts.
+
+<sub>3D models load on demand and stay cached on your PC. Available controls vary by model and save. Paint, geometry and clothing fit can differ in game.</sub>
+
+## <a name="sharing"><img src="assets/readme/community.svg" width="29" align="absmiddle" alt=""></a> Community and XML
+
+<p align="center">
+  <a href="https://marea.offset32.com/img/editor/community-2360.webp"><img src="assets/readme/community.webp" width="49%" alt="Community posts with creator names, likes, post numbers and a 3D car preview"></a>
+  <a href="https://marea.offset32.com/img/editor/xml-2360.webp"><img src="assets/readme/xml.webp" width="49%" alt="Outfit XML dialog with import, export and format options"></a>
+</p>
+
+**Share a build.** Publish a car or outfit with a title and optional display name. Your save file and custom plate text stay out of the post. Manage or remove your builds under **My posts**.
+
+**Find a friend’s build.** Enter their post number in **Discover**, or browse Lucia, Jason and Cars by **Newest** or **Most popular**. Like a post, preview it in 3D and queue it for a free slot.
+
+**Exchange XML files.** Import or export a build in Garage or Wardrobe. Choose **Marea only** for local files or **Game hashes** for online conversion to compatible Thunderkid XML. Check the target slot and any skipped items before accepting an import.
+
+[Sharing guide](https://marea.offset32.com/guides/community-xml/) · [All 22 screenshots](https://marea.offset32.com/#gallery)
+
+## <a name="progress"><img src="assets/readme/stats.svg" width="29" align="absmiddle" alt=""></a> Progress and unlocks
+
+| Editor | What you can change |
 | --- | --- |
-| <img src="assets/readme/wallet.svg" width="23" alt=""> **Money** | Cash on hand and Buckme checking or savings accounts present in the save. |
-| <img src="assets/readme/characters.svg" width="23" alt=""> **Characters** | Lucia and Jason’s relationship, hair, body art and experimental body sliders. Browse grouped NPC looks or restore a character. |
-| <img src="assets/readme/stats.svg" width="23" alt=""> **Progress** | Skills, criminal profile, shooting range medals and the experimental completion checklist for activities, challenges and collectibles. |
-| <img src="assets/readme/wardrobe.svg" width="23" alt=""> **Inventory** | Edit eight pocket item counts separately for Lucia and Jason. |
-| <img src="assets/readme/armory.svg" width="23" alt=""> **Armory** | Browse the in-game collection, finishes and camos. |
+| [Overview](https://marea.offset32.com/img/editor/overview-2360.webp) | Adjust cash, strength, cardio and focus for each character, plus Lucia and Jason’s relationship. |
+| [Buckme](https://marea.offset32.com/img/editor/buckme-2360.webp) | Edit the checking and savings accounts present in your save. |
+| [Stats](https://marea.offset32.com/img/editor/stats-2360.webp) | Max health, special meter and seven skills for both characters. Reset physique or set the Professional criminal profile. |
+| Map & attributes | Refill health, core bars and the special meter. In Experimental mode, raise skills to 99 or reveal the world map. |
+| [Clothes & outfits](https://marea.offset32.com/img/editor/presets-2360.webp) | Add missing shop clothing by group. Save a preset to a free slot without changing what you wear. |
+| [Pocket items](https://marea.offset32.com/img/editor/pockets-2360.webp) | Set eight item counts separately for Lucia and Jason. Fill all or set a count to zero to remove a stack. |
+| [Armory](https://marea.offset32.com/img/editor/armory-2360.webp) | Manage each character’s in-game collection, parts, finishes, camos and gold plating. |
+| [Shooting range](https://marea.offset32.com/img/editor/medals-2360.webp) | Check remaining medals or set them all to gold. |
+| [Completion](https://marea.offset32.com/img/editor/completion-2360.webp) | Review the 35 goals on the 100% checklist. Queue supported collectibles, races, stunts, sports, arcade games, drone trials and 80 challenges. |
 
 > [!WARNING]
-> Loading a save with experimental completion edits on PS5 may permanently unlock trophies. Restoring a backup cannot undo earned trophies. Some goals still require gameplay. Keep an unmodified backup and test experimental edits in a spare slot.
+> **PS5 trophies are permanent.** Loading a save with completion, map or shooting range edits can unlock trophies. Restoring a backup won’t remove them. Story missions still require gameplay, and Platinum is never guaranteed.
 
-## Downloads and support
+[Cash, skills and progress guide](https://marea.offset32.com/guides/progress/)
 
-Download **Marea.exe** from [GitHub Releases](https://github.com/Offset32/Marea/releases/latest). The built-in updater uses `latest.txt` automatically. It verifies the download and backs up the previous executable before replacement. The Windows build is unsigned. The release notes include its SHA-256 checksum.
+## <a name="start"><img src="assets/readme/start.svg" width="29" align="absmiddle" alt=""></a> Quick start
 
-[Website](https://marea.offset32.com/) · [Changelog](CHANGELOG.md) · [Discord](https://discord.gg/mhE7ta8Wx8) · [Report an issue](https://github.com/Offset32/Marea/issues)
+1. **Back up your story save.** Create a spare manual save on PS5 and keep the original untouched. Marea is for single-player story mode only.
+2. **[Download Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** (168.4 MB). Run the portable app on 64-bit Windows 10 or 11. Marea processes saves online. The speaker icon toggles interface sounds.
+3. **Choose a save.** For **Get save from PS5**, connect both devices to the same network and sign in to GarlicSaves. For decrypted SARC saves, use **Open file** or **Open folder** and check the slot and date.
+4. **Review your edits.** Choose **Save & send** for a console transfer or **Save changes** for a local file. On PS5, use **Load Game** to select the edited slot.
+
+[PS5 transfer and local file guide](https://marea.offset32.com/guides/ps5-saves/) · [Frequently asked questions](https://marea.offset32.com/#faq)
+
+<details>
+<summary><strong>Reopening a save and GarlicSaves limits</strong></summary>
+
+Only console transfers need GarlicSaves, a separate service with its own account and limits. Marea can reopen a matching local copy without spending another GarlicSaves job before you send it back. If you’ve played further on PS5, check the timestamp before editing.
+
+</details>
+
+<details>
+<summary><strong>Updates and download verification</strong></summary>
+
+The Windows app is unsigned. You can compare the SHA-256 checksum against the [release notes](https://github.com/Offset32/Marea/releases/latest). You only need `Marea.exe`.
+
+On the opening screen, choose **Updates → Download & install → Restart now**. Marea reads `latest.txt` automatically, verifies the download and backs up the previous executable.
+
+</details>
 
 ---
 
+<p align="center">
+  <a href="https://offset32.com/"><img src="assets/readme/offset32.svg" width="36" alt="Offset32"></a><br>
+  <strong>Marea by <a href="https://offset32.com/">Offset32</a></strong><br>
+  <a href="https://marea.offset32.com/">Website</a> &nbsp; · &nbsp;
+  <a href="CHANGELOG.md">Changelog</a> &nbsp; · &nbsp;
+  <a href="https://discord.gg/mhE7ta8Wx8">Discord</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Offset32/Marea/issues">Report an issue</a>
+</p>
+
 <p align="center"><sub>
-  Made by <a href="https://offset32.com/">Offset32</a> &nbsp; · &nbsp; Thanks to Xeno King of Xeno GTA 6 Editor and Xenoverse.<br>
+  Special thanks to Xeno King of Xeno GTA 6 Editor and Xenoverse.<br>
   Marea is an unofficial fan project. Rockstar Games and Take-Two Interactive do not endorse it.<br>
   Grand Theft Auto, GTA VI and GTA 6 are trademarks of Take-Two Interactive.
 </sub></p>
