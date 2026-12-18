@@ -1,5 +1,33 @@
 # Marea changelog
 
+## 0.8.6
+
+Choose how a shirt sits, build a character from individual creature parts, or preview a spoiler before fitting it. Marea 0.8.6 brings more of the edits you make into the 3D preview.
+
+### Wardrobe Studio
+
+- **Wear states** let you compare open, half-open, tucked and rolled styles where available. Left and right gloves now appear on the correct hand. Hidden pieces disappear from the preview.
+- **Item search** finds preset pieces as well as shop clothing. Search by name, item number or game hash. Turn on **IDs** to check individual pieces and their wear states.
+- **460 outfit presets** include 57 STF sets. Browse individual helmets, body armor, holsters, masks and mission gear.
+- **589 additional 3D models** improve previews for more than 14,000 alternate fits. Some states share a model or use an approximate fit.
+
+### Characters
+
+- **Looks** brings hairstyles, hair color and tattoos into Studio. Preview supported styles and choose whether to apply them to the character. Additional options include Jason’s beards and Lucia’s brows and lashes.
+- Open **Unlocks → Ped models → Creature studio** to try 72 presets or mix compatible heads and body parts. Keep a separate save before experimenting with character swaps.
+
+### Garage
+
+- Preview more tuning parts in 3D, including spoilers. The new library covers 420 fitted parts across 92 vehicle models.
+- Browse new vehicle builds, police and service configurations, the Mucker and the Wheelchair. Older Community builds and XML files keep their original vehicle choices.
+- Use the **fuel pump** to refill an eligible vehicle or **Refill all** for the garage. Newly added vehicles start with a full tank.
+- Experimental armed builds include the APC, Buzzard, Brigade and Patriot. **Unlock missiles** sets the P-996 Lazer’s missile and machine gun unlocks. Firing and clearance remain unverified on PS5.
+
+### XML and model loading
+
+- Import more custom XML builds, including TheThunderkid’s Flying Boat and the Andrea, Mandy and Viki outfits.
+- Download detailed models as needed and reuse verified files from the local cache. Existing 0.8.5 model downloads remain available.
+
 ## 0.8.5
 
 Marea now lets you try on an outfit, compare paint colors and share a build before writing changes to your save.

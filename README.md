@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
   <br>
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.5">v0.8.5</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.6">v0.8.6</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
 
 <p align="center">
@@ -31,6 +31,8 @@
 
 **Swap models · Unlocks → Ped models**<br>Choose Lucia or Jason and enable **Experimental NPC swaps**. Search **4,647 NPC options** across both characters by name, role or ID. Browse story characters, police, crews, bosses and costumes. Choose a variant, select **Use** and save. Switch back with **Restore Lucia** or **Restore Jason**.
 
+**Creature studio · Unlocks → Ped models**<br>Start with one of 72 presets or combine compatible heads and body parts in 3D.
+
 **Borrow clothes · Wardrobe → NPCs**<br>Keep your character and search by name or job. Choose **Outfits** for a complete look or **Pieces** for a single item. There are **30,233 clothing combinations** from 2,377 NPC sources.
 
 **Change appearance · Unlocks → Character looks**<br>Change hairstyles and hair color or add body art. The [33 body controls](https://marea.offset32.com/img/editor/body-2360.webp) across Lucia and Jason adjust shape, weight and muscle without changing skill stats.
@@ -47,14 +49,15 @@
 
 ### [Wardrobe Studio](https://marea.offset32.com/guides/wardrobe/)
 
-- Search by design, color or category in grid or list view. Favorite individual variants or start with one of **397 presets**.
+- Search by design, color, item number or game hash. Favorite individual variants or start with one of **460 presets**, including 57 STF outfits.
+- Try on different wear states, from open collars to rolled sleeves. Choose **Looks** to preview hairstyles, colors and tattoos.
 - Click a piece to try it on. Click again to remove it. Rotate and zoom, then choose **Apply outfit** when the layers look right.
 - Keep **10 saved outfits per character** separate from the clothes worn now. Save reusable templates, set the worn mask and fill the three mask wheel slots.
 
 ### [3D Garage](https://marea.offset32.com/guides/garage/)
 
 - Browse cars, bikes, boats and aircraft by picture. Open a model to compare versions, police liveries and conversions, or try the golden car build.
-- Rotate the preview, hover over primary and secondary paint colors and click to apply. Edit compatible parts, plate text and the radio station.
+- Rotate the preview, compare paint colors and preview compatible tuning parts. Edit the plate and radio station, or use the fuel pump to refill a vehicle.
 - Add a vehicle and order it from the in-game phone. New vehicles get trunk storage on **155 supported models**. Existing trunks stay unchanged.
 - Experimental options include **Make bulletproof**, keeping eligible stolen cars, swapping models and repairing mismatched tuning parts.
 
