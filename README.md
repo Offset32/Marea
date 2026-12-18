@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
   <br>
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.6">v0.8.6</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.7">v0.8.7</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@
 - Search by design, color, item number or game hash. Favorite individual variants or start with one of **460 presets**, including 57 STF outfits.
 - Try on different wear states, from open collars to rolled sleeves. Choose **Looks** to preview hairstyles, colors and tattoos.
 - Click a piece to try it on. Click again to remove it. Rotate and zoom, then choose **Apply outfit** when the layers look right.
-- Keep **10 saved outfits per character** separate from the clothes worn now. Save reusable templates, set the worn mask and fill the three mask wheel slots.
+- Keep **10 saved outfits per character** alongside **Clothes worn now** (including tactical helmets and NPC pieces). Save reusable templates, set the worn mask and fill the three mask wheel slots.
 
 ### [3D Garage](https://marea.offset32.com/guides/garage/)
 
@@ -100,8 +100,8 @@
 ## <a name="start"><img src="assets/readme/start.svg" width="29" align="absmiddle" alt=""></a> Quick start
 
 1. **Back up your story save.** Create a spare manual save on PS5 and keep the original untouched. Marea is for single-player story mode only.
-2. **[Download Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** (168.4 MB). Run the portable app on 64-bit Windows 10 or 11. Marea processes saves online. The speaker icon toggles interface sounds.
-3. **Choose a save.** For **Get save from PS5**, connect both devices to the same network and sign in to GarlicSaves. For decrypted SARC saves, use **Open file** or **Open folder** and check the slot and date.
+2. **[Download Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** (202.1 MB). Run the portable app on 64-bit Windows 10 or 11. Marea processes saves online. The speaker icon toggles interface sounds.
+3. **Choose a save.** For **Get save from PS5**, connect both devices to the same network and sign in to GarlicSaves. For decrypted SARC saves (JSAV or ASAV), use **Open file** or **Open folder** and check the slot and date.
 4. **Review your edits.** Choose **Save & send** for a console transfer or **Save changes** for a local file. On PS5, use **Load Game** to select the edited slot.
 
 [PS5 transfer and local file guide](https://marea.offset32.com/guides/ps5-saves/) · [Frequently asked questions](https://marea.offset32.com/#faq)

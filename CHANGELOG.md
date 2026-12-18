@@ -1,5 +1,28 @@
 # Marea changelog
 
+## 0.8.7
+
+This update makes tactical helmets, gear and combat boots behave properly across outfit slots, lets you apply them directly to **Clothes worn now**, and adds support for local decrypted `ASAV` saves.
+
+### Wardrobe & tactical gear
+
+- **Tactical gear & NPC boots:** added full 3D outfit support for hundreds more NPC helmets, duty belts, holsters, gloves, goggles and combat boots so they apply cleanly and persist across saves.
+- **Cleaner layer swaps:** mapped unslotted duty belts, leg holsters, backpacks, gloves and caps to their proper slots, expanded slot-1 vs. slot-3 helmet conflicts (including riot, combat and NPC helmets, without affecting the helmet camera), and ensured NPC single-piece applies swap cleanly within the same layer.
+- **Appearance cache cleanup:** replacing a tactical/NPC piece with a shop item or clearing an outfit now removes unused custom definitions when no other outfit shares them.
+- **Direct-trial & Studio fixes:** fixed default wear state handling for direct-trial pieces, fixed Studio click handling so direct-trial pieces apply without enabling Experimental NPC mode, and preserved selected wear states when applying items in 2D mode.
+
+### Clothes worn now
+
+- **Active worn slot support:** tactical/SWAT/STF helmets, NPC clothing and Jason’s **Player fit** swap now work directly on **Clothes worn now** across the Catalog, 3D Studio and NPCs tabs, as well as the 10 saved outfit slots.
+
+### Local saves
+
+- **ASAV & JSAV support:** open and edit decrypted local SARC files in GTA VI’s `ASAV` container format alongside raw `JSAV` files. Each file keeps its original container format when saving changes back to disk.
+
+### Before editing
+
+Keep a separate manual backup before editing. Local checks verify save structure and round-trip integrity, and in-game rendering on PS5 still requires testing on console. Mission, cutscene or safehouse wardrobe triggers may still remove headgear from the active outfit in game.
+
 ## 0.8.6
 
 Choose how a shirt sits, build a character from individual creature parts, or preview a spoiler before fitting it. Marea 0.8.6 brings more of the edits you make into the 3D preview.
