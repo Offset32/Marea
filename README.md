@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
   <br>
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.7">v0.8.7</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.8">v0.8.8</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
 
 <p align="center">

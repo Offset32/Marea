@@ -1,5 +1,35 @@
 # Marea changelog
 
+## 0.8.8
+
+This update works on NPC clothes that disappear in the game, gives vaguely named items real names and colors, and lets you keep your own outfits outside your save.
+
+### NPC outfits
+
+- **NPC pieces that stay invisible:** Marea now saves the extra data the game needs to draw NPC clothing, for more than 25,000 pieces. Earlier versions often left it out. The clothes worn now go first.
+- **Repair older saves:** change any outfit of Lucia or Jason and save. Marea then rebuilds the old data for that character.
+- **Clear warnings:** Marea tells you when a save holds NPC pieces the game can’t draw. Pieces that may stay invisible are marked in the NPCs tab.
+- **There is a limit, but it isn’t your inventory:** each character has room for the data of a few NPC outfits. One outfit fits. Many different ones can fill it.
+
+### Wardrobe
+
+- **Better names:** hundreds of items called “Variant”, “Cut” or “Unnamed” now show their type or color.
+- **More pictures:** 228 more pieces have their own picture, including tactical rigs, vests, helmets and masks. Cards now show the color first.
+- **My outfits:** save an outfit in Marea itself, without using one of the 10 slots in the game.
+- **GOAT outfits:** 10 new ready-made outfits for Jason, including Senator Heist, Night Raid and Black Vest Detective.
+- **Copy hashes:** right-click an item to copy its hash.
+- **Search** finds more of what you type, including earpieces and colors.
+- **New experimental items:** a bathrobe, 36 beards, 25 piercings and 10 grillz.
+- **3D preview:** added models for pieces that had none. This also restores previews that failed to load in 0.8.7.
+
+### Opening saves
+
+- **Drag and drop** a decrypted save onto the start screen to open it.
+
+### Before editing
+
+Keep a separate backup before editing. The new NPC drawing data and the experimental items passed checks on the save file, but have not been tested on a PS5 yet. For the best chance, wear one NPC outfit at a time.
+
 ## 0.8.7
 
 This update makes tactical helmets, gear and combat boots behave properly across outfit slots, lets you apply them directly to **Clothes worn now**, and adds support for local decrypted `ASAV` saves.
