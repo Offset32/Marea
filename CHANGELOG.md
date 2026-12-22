@@ -1,5 +1,41 @@
 # Marea changelog
 
+## 0.8.9
+
+Clothes in the 3D Studio now look much closer to the game. This update also adds story outfits and phone cases, gives every NPC piece a name, and makes sending a save and bulk unlocks safer.
+
+### 3D Studio
+
+- **Detailed clothes:** more than 5,100 shop items for Lucia and Jason now show their own fabric, colors, seams, prints and logos. Before, most pieces were one flat color.
+- **GOAT outfits:** police badges and the SHERIFF and POLICE labels on vests and caps are now visible.
+- **NPC pieces:** 1,610 more 3D shapes. All but 14 of the 24,546 NPC pieces now have a picture and a 3D model.
+- **Small downloads:** Marea only fetches the detail for the pieces you look at and keeps it on your PC. The first time you open a piece can take a moment.
+
+### Wardrobe
+
+- **Story outfits:** 96 looks from the story, 54 for Lucia and 42 for Jason. Find them under **Presets → Story** and turn on **Experimental outfits** first. Their names mention story missions.
+- **Every NPC piece has a name:** “Shoes 01” and similar labels now say what the piece is, such as Track jacket or Pendant necklace.
+- **No more “Unnamed item” in outfits:** 177 pieces now have a name, and 55 of them have a new picture. Tattoos, hair, make-up and other parts of a character’s look are marked **Look**, so you can tell them apart from clothes.
+- **Watches** set to the right wrist now show on the right wrist.
+
+### Phone cases
+
+- **44 phone cases**, 22 for each character, under **Unlocks → Phone cases**. Click a case to use it. **Add all** adds the rest and keeps the case you use now.
+- The small phone pictures are drawings. Patterned and branded cases look different in the game.
+
+### Safer edits
+
+- **Sending a save to your PS5:** if **Console Settings** is ticked in Data Transfer, Marea now stops the transfer. Earlier versions could answer with blank settings. Leave only **User data** ticked.
+- **Adding clothes in bulk:** 71 pieces that may get in the way of missions or activities are now left out. You can still add them one by one in Wardrobe.
+- **Tattoos:** the button that added all body art at once is gone, because too many can stop the tattoo shop, barber and salon from working. You can still add them one by one.
+
+### Good to know
+
+- Hair, beards and a few accessories keep the simpler 3D look. Colors of some NPC clothes are estimates.
+- Story outfits and phone cases passed checks on save files, but have not been tested on a PS5 yet. The 3D Studio is a preview, so an outfit can look different in the game.
+- This update does not undo tattoos or clothes you already added in bulk.
+- Keep a separate backup before editing.
+
 ## 0.8.8
 
 This update works on NPC clothes that disappear in the game, gives vaguely named items real names and colors, and lets you keep your own outfits outside your save.

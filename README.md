@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
   <br>
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.8">v0.8.8</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.9">v0.8.9</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
 
 <p align="center">
@@ -43,13 +43,14 @@
 ## <a name="studio"><img src="assets/readme/studio.svg" width="29" align="absmiddle" alt=""></a> 3D Studio
 
 <p align="center">
-  <a href="https://marea.offset32.com/img/editor/jason-2360.webp"><img src="assets/readme/jason.webp" width="49%" alt="Jason’s outfit in Studio with a live mannequin, saved slot and clothing catalog"></a>
+  <a href="https://marea.offset32.com/img/editor/jason-2360.webp"><img src="assets/readme/jason.webp" width="49%" alt="Jason in the Skull Patrol outfit with a SHERIFF vest and police badge in Wardrobe Studio"></a>
   <a href="https://marea.offset32.com/img/editor/garage-2360.webp"><img src="assets/readme/garage.webp" width="49%" alt="A Formula Red Truffade Thrax with the primary and secondary paint palette in 3D Garage"></a>
 </p>
 
 ### [Wardrobe Studio](https://marea.offset32.com/guides/wardrobe/)
 
-- Search by design, color, item number or game hash. Favorite individual variants or start with one of **460 presets**, including 57 STF outfits.
+- See more than **5,100 shop items** with their own fabric, colors, seams, prints and logos.
+- Search by design, color, item number or game hash. Favorite individual variants or start with one of **573 presets**, including 57 STF, 10 GOAT and 96 story outfits.
 - Try on different wear states, from open collars to rolled sleeves. Choose **Looks** to preview hairstyles, colors and tattoos.
 - Click a piece to try it on. Click again to remove it. Rotate and zoom, then choose **Apply outfit** when the layers look right.
 - Keep **10 saved outfits per character** alongside **Clothes worn now** (including tactical helmets and NPC pieces). Save reusable templates, set the worn mask and fill the three mask wheel slots.
@@ -76,7 +77,7 @@
 
 **Exchange XML files.** Import or export a build in Garage or Wardrobe. Choose **Marea only** for local files or **Game hashes** for online conversion to compatible Thunderkid XML. Check the target slot and any skipped items before accepting an import.
 
-[Sharing guide](https://marea.offset32.com/guides/community-xml/) · [All 22 screenshots](https://marea.offset32.com/#gallery)
+[Sharing guide](https://marea.offset32.com/guides/community-xml/) · [All 23 screenshots](https://marea.offset32.com/#gallery)
 
 ## <a name="progress"><img src="assets/readme/stats.svg" width="29" align="absmiddle" alt=""></a> Progress and unlocks
 
@@ -88,6 +89,7 @@
 | Map & attributes | Refill health, core bars and the special meter. In Experimental mode, raise skills to 99 or reveal the world map. |
 | [Clothes & outfits](https://marea.offset32.com/img/editor/presets-2360.webp) | Add missing shop clothing by group. Save a preset to a free slot without changing what you wear. |
 | [Pocket items](https://marea.offset32.com/img/editor/pockets-2360.webp) | Set eight item counts separately for Lucia and Jason. Fill all or set a count to zero to remove a stack. |
+| [Phone cases](https://marea.offset32.com/img/editor/phones-2360.webp) | Choose one of 22 cases for each character or add them all. |
 | [Armory](https://marea.offset32.com/img/editor/armory-2360.webp) | Manage each character’s in-game collection, parts, finishes, camos and gold plating. |
 | [Shooting range](https://marea.offset32.com/img/editor/medals-2360.webp) | Check remaining medals or set them all to gold. |
 | [Completion](https://marea.offset32.com/img/editor/completion-2360.webp) | Review the 35 goals on the 100% checklist. Queue supported collectibles, races, stunts, sports, arcade games, drone trials and 80 challenges. |
@@ -100,7 +102,7 @@
 ## <a name="start"><img src="assets/readme/start.svg" width="29" align="absmiddle" alt=""></a> Quick start
 
 1. **Back up your story save.** Create a spare manual save on PS5 and keep the original untouched. Marea is for single-player story mode only.
-2. **[Download Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** (202.1 MB). Run the portable app on 64-bit Windows 10 or 11. Marea processes saves online. The speaker icon toggles interface sounds.
+2. **[Download Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** (280.7 MB). Run the portable app on 64-bit Windows 10 or 11. Marea processes saves online. The speaker icon toggles interface sounds.
 3. **Choose a save.** For **Get save from PS5**, connect both devices to the same network and sign in to GarlicSaves. For decrypted SARC saves (JSAV or ASAV), use **Open file** or **Open folder** and check the slot and date.
 4. **Review your edits.** Choose **Save & send** for a console transfer or **Save changes** for a local file. On PS5, use **Load Game** to select the edited slot.
 
