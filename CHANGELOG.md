@@ -1,5 +1,39 @@
 # Marea changelog
 
+## 0.9.0
+
+This update fixes NPC outfits that lost parts in the game, such as police uniforms that only showed the hat and belt. It also raises the save limits.
+
+### NPC outfits
+
+- **Complete outfits:** Marea now saves the data for NPC pieces in a way that fits what the game can draw. Before, shirts, trousers and badges could stay invisible, most often in saves with several NPC outfits.
+- **Automatic repair:** save any change and Marea also repairs NPC outfits with missing parts, as far as there is room. You no longer have to edit the outfit itself.
+- **The outfit you wear goes first**, then the outfits you just changed. If space is tight, Marea completes whole outfits before it starts on the next one.
+- **NPC counter:** Wardrobe shows how much room is used, such as **NPC 16/23**, and marks outfits that will miss pieces.
+- **Motorcycle helmets** no longer take up room or give a false warning.
+
+### Wardrobe
+
+- **Outfit names:** more outfits in your slots now show their name from the game, such as Crime Spree and Hunting Gear.
+- **Damaged saves:** if Marea can’t edit outfits because the inventory in a save is damaged, the message now says so.
+
+### Higher save limits
+
+| Per person | Before | Now |
+|---|---:|---:|
+| Saves per day | 30 | **300** |
+| Opens per day | 75 | **150** |
+| Opens and saves per hour | 10 | **60** |
+
+The total for everyone together goes from 5,000 to 10,000 a day. These limits also apply if you still use an older version.
+
+### Good to know
+
+- The game draws at most 23 different NPC pieces per character, for all outfits together. That is about three full NPC outfits. Marea can’t raise this limit, so keep the counter at 23 or lower.
+- To repair a save from 0.8.8 or 0.8.9, open it, change anything and save. Wear the outfit you want to see first.
+- These fixes passed checks on many save files, but have not been tested on a PS5 yet.
+- Keep a separate backup before editing.
+
 ## 0.8.9
 
 Clothes in the 3D Studio now look much closer to the game. This update also adds story outfits and phone cases, gives every NPC piece a name, and makes sending a save and bulk unlocks safer.

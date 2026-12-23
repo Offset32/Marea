@@ -12,7 +12,7 @@
   &nbsp;
   <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
   <br>
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.8.9">v0.8.9</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.0">v0.9.0</a> &nbsp; · &nbsp; Windows 10/11 x64 &nbsp; · &nbsp; Internet required</sub>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 **Creature studio · Unlocks → Ped models**<br>Start with one of 72 presets or combine compatible heads and body parts in 3D.
 
-**Borrow clothes · Wardrobe → NPCs**<br>Keep your character and search by name or job. Choose **Outfits** for a complete look or **Pieces** for a single item. There are **30,233 clothing combinations** from 2,377 NPC sources.
+**Borrow clothes · Wardrobe → NPCs**<br>Keep your character and search by name or job. Choose **Outfits** for a complete look or **Pieces** for a single item. The game draws up to 23 different NPC pieces per character, and Marea counts them for you. There are **30,233 clothing combinations** from 2,377 NPC sources.
 
 **Change appearance · Unlocks → Character looks**<br>Change hairstyles and hair color or add body art. The [33 body controls](https://marea.offset32.com/img/editor/body-2360.webp) across Lucia and Jason adjust shape, weight and muscle without changing skill stats.
 
