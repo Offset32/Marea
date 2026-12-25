@@ -1,5 +1,27 @@
 # Marea changelog
 
+## 0.9.1
+
+This update fixes the Wardrobe search and helps the outfit you wear stay complete while you play.
+
+### Wardrobe search
+
+- **Searching for a type of clothing now finds that type:** “belt” shows belts and belt gear. Before, it also showed glasses, gloves and shoes, because Marea searched the names of outfits and NPCs the pieces came from.
+- **Whole words count:** “bag” no longer finds strappy sandals, “ring” no longer finds ringer tees and “boots” no longer finds bootcut jeans.
+
+### NPC outfits
+
+- **Clothes that vanish while you play:** when you take off a hat, glasses, a mask or headphones, the game can overwrite the data of another NPC piece. Marea now keeps the NPC pieces you wear away from the places where that happens.
+- **NPC counter:** it now turns orange above 12 pieces. The limit is still 23, but above 12 some pieces can be overwritten while you play.
+
+### Good to know
+
+- Switch or edit an outfit in Marea and save once to get this protection.
+- For the best result, use one full NPC outfit per character. Outfits you don’t wear can still lose pieces above 12.
+- Is a piece missing? Open the save in Marea, change anything and save again. This works as long as the counter is at 23 or lower.
+- The outfit fix passed checks on test saves, but has not been tested on a PS5 yet.
+- Keep a separate backup before editing.
+
 ## 0.9.0
 
 This update fixes NPC outfits that lost parts in the game, such as police uniforms that only showed the hat and belt. It also raises the save limits.
