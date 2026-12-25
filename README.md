@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.3">v0.9.3</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 294 MB &nbsp;·&nbsp; No installer</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.4">v0.9.4</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 299 MB &nbsp;·&nbsp; No installer</sub>
 </p>
 
 <p align="center">
@@ -31,12 +31,20 @@
   <img src="assets/readme/garage.webp" width="100%" alt="A red Truffade Thrax in Marea's 3D Garage with the paint palette open">
 </p>
 
-## New in 0.9.3
+## New in 0.9.4
 
-- **Saves from every region:** PS5 saves from Japan, Australia and New Zealand now open.
-- **Large inventories stay editable:** a save with more than 5,470 items keeps its garage, clothing and outfit edits, and **Save anyway** works.
+<p align="center">
+  <img src="assets/readme/armory.webp" width="100%" alt="A gold Duke 1922 with a suppressor in Marea's new 3D Armory">
+</p>
 
-And since 0.9.2:
+- **A new layout.** Garage, Armory and Wardrobe open in 3D with your own list beside it. Paint, finishes and clothes get the full screen, and **X** or **Esc** takes you back.
+- **Armory in 3D.** Turn 118 weapons around and see parts, finishes, camos and gold before you save.
+- **101 more builds and liveries**, plus 7 boats you can now add.
+- **Drag clothes off** the figure to remove them. Clothes and pieces share one view.
+- **Clear messages.** One panel shows what is wrong and what to do, and a log file helps us help you.
+- **More reliable sending** to your PS5, with an explanation when it stops at NW-102254-4.
+
+And since 0.9.2, your saves are edited on your own PC:
 
 <p align="center">
   <img src="assets/readme/local.svg" width="32%" alt="Edited on your PC: opening, editing and saving now happen inside Marea, not on a server">
@@ -60,8 +68,8 @@ First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps
 ## <a name="wardrobe"></a>Wardrobe
 
 <p align="center">
-  <img src="assets/readme/jason.webp" width="49%" alt="Jason in the Skull Patrol outfit with a sheriff vest in Wardrobe Studio">
-  <img src="assets/readme/clothes.webp" width="49%" alt="Lucia in Wardrobe Studio next to NPC shirts grouped by design and color">
+  <img src="assets/readme/jason.webp" width="49%" alt="Jason in a red cap, green long sleeve top and hiking boots in the new Wardrobe">
+  <img src="assets/readme/clothes.webp" width="49%" alt="Lucia in the new Wardrobe, with what she wears on the left and all clothes on the right">
 </p>
 
 - **Try it on in 3D.** Over **5,100 shop items** with their own fabric, prints and logos.
@@ -73,7 +81,11 @@ First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps
 
 ## <a name="garage"></a>Garage
 
-- **Add any of 255 vehicles:** cars, bikes, boats and aircraft, with police versions and special builds.
+<p align="center">
+  <img src="assets/readme/garage-list.webp" width="100%" alt="The new Garage with a list of vehicles and an orange Vapid Ganado in 3D">
+</p>
+
+- **Add any of 262 vehicles:** cars, bikes, boats and aircraft, with police versions and special builds.
 - **Paint and tune in 3D.** Compare colors and parts before you save.
 - **Set the details.** Change the plate and radio station, refill the tank or make a car bulletproof.
 
@@ -110,7 +122,7 @@ Character swaps are experimental and can affect story scenes, so try them in a s
 | --- | --- |
 | **Overview** | Cash, strength, cardio, focus and the relationship between Lucia and Jason |
 | **Buckme** | Checking and savings balances |
-| **Armory** | Weapons, ammo, parts, finishes, camos and gold plating |
+| **Armory** | Weapons in 3D, ammo, parts, finishes, camos and gold plating |
 | **Unlocks** | Stats, shop clothing, pocket items, phone cases, the map and shooting range medals |
 | **Completion** | Collectibles, races, stunts and challenges from the 100% checklist |
 
@@ -139,7 +151,7 @@ Decrypted SARC files need no connection at all. These parts go online:
 
 <br>
 
-Marea makes a backup in **Marea files**, next to the app, each time it changes a file. Keep your own copy as well. Marea is for single-player story saves only and does not touch GTA Online.
+Marea makes a backup in **Marea files**, next to the app, each time it changes a file. Keep your own copy as well. The same folder holds `marea-log.txt`, which helps us find out what went wrong. It leaves out your name, addresses, account numbers and keys. Marea is for single-player story saves only and does not touch GTA Online.
 
 </details>
 

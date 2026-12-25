@@ -1,5 +1,59 @@
 # Marea changelog
 
+## 0.9.4
+
+**The biggest update to how Marea looks and works so far.** Garage, Armory and Wardrobe now open in 3D, with a clean list next to it. Every weapon can be viewed from all sides, there are 101 more car builds and liveries, and sending to your PS5 is more reliable.
+
+![The new Garage: your vehicles on the left, the selected car in 3D](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/garage-list.webp)
+
+### A new layout
+
+- **3D first:** open Garage, Armory or Wardrobe and you see your car, weapon or outfit right away, with your own list beside it.
+- **Room to work:** buttons such as **Paint & parts**, **Finishes** and **Clothes** open a full view with only what you need. Close it with **X** or **Esc** and you are back at your list.
+- **The same everywhere:** all three sections work the same way. Learn one and you know them all.
+- **Prefer the old way?** Switch to **List** or **Photo** at the top.
+
+### Armory in 3D
+
+![A gold Duke 1922 with a suppressor in the new 3D Armory](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/armory.webp)
+
+- **118 weapons in 3D:** turn them, zoom in and see parts, finishes, camos and gold before you save.
+- **Browse every weapon:** look at any weapon in the game and try its finishes, without changing your save.
+- **Cleaner ammo screen:** the ammo your weapons use comes first, with a bar that shows how full it is.
+
+### Garage
+
+- **101 more builds and liveries** on 63 vehicles, from tuned street cars to vans with full livery. Two are film tributes on the Penumbra FF, in orange and in lime.
+- **7 boats you can now add:** Dibnah, CB69, Predator L20S, Torlan, Azure, Tao and Rhode. That makes 262 vehicles.
+- **Simpler Add vehicle:** a calmer screen with less in the way.
+- **Browse every model:** view any vehicle in 3D and try paint and builds, without changing your save.
+
+### Wardrobe
+
+![Lucia in the new Wardrobe, with what she wears on the left and all clothes on the right](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/clothes.webp)
+
+- **Clothes and pieces in one view:** what your character wears is on the left, everything you can add is on the right. No more switching back and forth.
+- **Drag clothes off:** click a piece on the figure and drag it away to take it off, or press **Delete**.
+- **Hair & tattoos** have their own view, one click away.
+
+### Clear messages
+
+- **Everything that needs attention in one place:** warnings and errors now sit behind one icon. Each one says what is wrong and what to do, and takes you to the right screen.
+- **Log file:** Marea now keeps `marea-log.txt` in **Marea files**. It shows where opening, saving or sending went wrong. Your name, addresses, account numbers and keys are left out. If you ask for help, send us this file: **Show log file** opens it for you.
+
+### Sending to your PS5
+
+- **Fewer failed transfers:** Marea asks GarlicSaves for the transfer key faster and tries again on its own when the service is briefly busy.
+- **Error NW-102254-4 explained:** Marea now tells you why your PS5 stopped and what to do next.
+- **Limited accounts:** when GarlicSaves limits your account, Marea says so and waits, instead of using up more tries.
+
+### Good to know
+
+- **GarlicSaves limits some free accounts at the moment.** Marea cannot lift that. If you see this message, wait at least 30 minutes and then try once. Your edited save stays safe on your PC.
+- **Still on 0.9.1 or older?** Please update. Those versions save through our server, which can fail with error 503 on heavy saves. Since 0.9.2 Marea edits on your own PC.
+- **3D views are a guide.** Colors, parts and fit can differ a little from the game.
+- The new builds, boats and the changes to sending passed our checks, but have not been tested on a PS5 yet. Keep a separate backup before editing.
+
 ## 0.9.3
 
 This update fixes two reports from players: large inventories that Marea called damaged, and PS5 saves from other regions that it refused.
