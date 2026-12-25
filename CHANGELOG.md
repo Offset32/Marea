@@ -1,5 +1,30 @@
 # Marea changelog
 
+## 0.9.2
+
+Marea now edits your saves on your own PC. Before, every save went through our server.
+
+### Saves
+
+- **SARC files work offline:** open, edit and save a decrypted file without internet, an account or a daily limit. The file never leaves your PC.
+- **PS5 saves:** GarlicSaves still unlocks your save and locks it again. Everything in between now happens in Marea, so a problem with our server can no longer stop you from editing.
+- **No more expired sessions:** leave a save open as long as you like.
+- **Faster:** most saves open and save in less than a second.
+
+### Also on your PC now
+
+- Item lists and item IDs.
+- XML import and export with game hashes.
+
+### Fixed
+
+- Drop a SARC file on the Marea icon to open it. Before, Marea started without your save.
+
+### Good to know
+
+- Community, updates and 3D models you haven't viewed yet still need internet.
+- This version passed checks on many saves, but not yet a full round trip to a PS5. Keep a separate backup before editing.
+
 ## 0.9.1
 
 This update fixes the Wardrobe search and helps the outfit you wear stay complete while you play.

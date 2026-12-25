@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="162" viewBox="0 0 400 162" role="img">
+  <title>Edited on your PC. Opening, editing and saving now happen inside Marea, not on a server.</title>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#1b1c2c"/><stop offset="1" stop-color="#11121c"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2=".7"><stop stop-color="#88efd2" stop-opacity=".85"/><stop offset=".45" stop-color="#88efd2" stop-opacity=".12"/><stop offset="1" stop-color="#8f8aff" stop-opacity=".35"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#88efd2" stop-opacity=".30"/><stop offset="1" stop-color="#88efd2" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="400" height="162" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)"><rect width="400" height="162" fill="url(#bg)"/><circle cx="46" cy="40" r="120" fill="url(#glow)"/></g>
+  <rect x="1" y="1" width="398" height="160" rx="17" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g transform="translate(26 22) scale(1.25)" fill="none" stroke="#88efd2" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v12H3ZM9 20h6M12 16v4M8.5 10l2.5 2.5 4.5-5"/></g>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"><text x="28" y="86" fill="#f6f4ff" font-size="19" font-weight="650" letter-spacing="-.3">Edited on your PC</text><text x="28" y="116" fill="#b9bacb" font-size="14.5">Opening, editing and saving now happen</text><text x="28" y="138" fill="#b9bacb" font-size="14.5">inside Marea, not on a server.</text></g>
+</svg>
