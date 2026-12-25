@@ -165,6 +165,7 @@ Still stuck? Ask on [Discord](https://discord.gg/mhE7ta8Wx8) or [report an issue
   <strong>Marea by <a href="https://offset32.com/">Offset32</a></strong><br>
   <a href="https://marea.offset32.com/">Website</a> &nbsp;·&nbsp;
   <a href="https://github.com/Offset32/Marea">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://radicle.network/nodes/oak.radicle.garden/rad:z31MKzPAarA2ghZnyzCDN5tLsHvT1">Radicle</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/mhE7ta8Wx8">Discord</a>
 </p>
 
