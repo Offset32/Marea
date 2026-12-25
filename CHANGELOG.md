@@ -1,5 +1,24 @@
 # Marea changelog
 
+## 0.9.3
+
+This update fixes two reports from players: large inventories that Marea called damaged, and PS5 saves from other regions that it refused.
+
+### Large inventories
+
+- **No more “inventory doesn't add up” for a full inventory:** a save with more than 5,470 items lost its garage, clothing and outfit edits, even when nothing was wrong with it. You can now edit everything already in it.
+- **Save anyway works:** it now lets you add clothes above 5,470 items, up to 9,000. More than 5,470 items has not been tested in the game, so keep a backup.
+- **New vehicles and weapons** still need free room. Remove some items first.
+
+### Saves from every region
+
+- **Japan, Australia and New Zealand:** PS5 saves from these versions of the game now open. Before, Marea said they were from another game.
+- If Marea still refuses a save, the message now shows its game ID. Please send us that ID.
+
+### Good to know
+
+- The Japanese version was checked with test files, not yet with a player's own save.
+
 ## 0.9.2
 
 Marea now edits your saves on your own PC. Before, every save went through our server.

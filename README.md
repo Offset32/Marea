@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.2">v0.9.2</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 294 MB &nbsp;·&nbsp; No installer</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.3">v0.9.3</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 294 MB &nbsp;·&nbsp; No installer</sub>
 </p>
 
 <p align="center">
@@ -31,7 +31,12 @@
   <img src="assets/readme/garage.webp" width="100%" alt="A red Truffade Thrax in Marea's 3D Garage with the paint palette open">
 </p>
 
-## New in 0.9.2
+## New in 0.9.3
+
+- **Saves from every region:** PS5 saves from Japan, Australia and New Zealand now open.
+- **Large inventories stay editable:** a save with more than 5,470 items keeps its garage, clothing and outfit edits, and **Save anyway** works.
+
+And since 0.9.2:
 
 <p align="center">
   <img src="assets/readme/local.svg" width="32%" alt="Edited on your PC: opening, editing and saving now happen inside Marea, not on a server">
