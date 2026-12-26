@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.5">v0.9.5</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 314 MB &nbsp;·&nbsp; No installer</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.6">v0.9.6</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 314 MB &nbsp;·&nbsp; No installer</sub>
 </p>
 
 <p align="center">
@@ -31,19 +31,18 @@
   <img src="assets/readme/garage.webp" width="100%" alt="A red Truffade Thrax in Marea's 3D Garage with the paint palette open">
 </p>
 
-## New in 0.9.5
+## New in 0.9.6
 
 <p align="center">
-  <img src="assets/readme/prints.webp" width="49%" alt="The back of a biker vest with a large patch, shown on Jason in 3D">
-  <img src="assets/readme/hair.webp" width="49%" alt="Lucia's loose bun up close in Marea's 3D Wardrobe">
+  <img src="assets/readme/forces.webp" width="49%" alt="Jason in LTF raid gear with helmet and vest, next to the list of LTF outfits">
+  <img src="assets/readme/weapon-versions.webp" width="49%" alt="Add weapons with the versions menu of the Hillinger M306 TMR open">
 </p>
 
-- **New Lucia and Jason.** Detailed 3D figures with moving hair, light, shadow and the game's own shop animations.
-- **Prints on your clothes.** More than 2,300 pieces from NPCs and missions show their real print, in 3D and on their card.
-- **183 new clothes**, plus police patches, badges and story pieces. Over 2,000 pieces have a name you can search for.
-- **One screen for your outfit.** The classic Wardrobe is back as the default, next to the 3D and list layouts.
-- **Outfits that stay complete.** Fixes for clothes that went missing in the game, most often on Jason.
-- **A better search for your PS5**, with the likely reason when it can't be found.
+- **50 new uniforms.** LTF, tactical teams, Navy, Coast Guard, Army and police pilots, together under **Forces**.
+- **Choose your weapon version.** Add the base weapon, a special version or both. Owning a special version no longer blocks the base one.
+- **By TheThunderkid.** An unmarked Montagne SUV and a biker look for Vicki.
+
+New in 0.9.5: detailed 3D figures, real prints on your clothes and outfits that stay complete.
 
 And since 0.9.2, your saves are edited on your own PC:
 
@@ -74,7 +73,7 @@ First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps
 </p>
 
 - **Try it on in 3D.** Over **5,100 shop items** and **2,300 printed NPC pieces** with their own fabric, prints and logos.
-- **Start with a look.** **573 preset outfits**, including story and police sets.
+- **Start with a look.** **623 preset outfits**, including story, police, LTF, Navy and Coast Guard sets.
 - **Borrow from anyone.** Take clothes from **2,377 NPCs**, as a full outfit or piece by piece.
 - **Keep your favorites.** Ten outfits per character in the game, and as many as you like in Marea.
 
@@ -98,7 +97,7 @@ First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps
   <img src="assets/readme/characters.webp" width="100%" alt="Character portraits in Marea with a search by name, role or ID">
 </p>
 
-- **Play as someone else.** Choose from **4,647 character options**: story characters, police, crews, bosses and costumes.
+- **Play as someone else.** Choose from **4,648 character options**: story characters, police, crews, bosses and costumes.
 - **Build a creature.** Start with one of 72 presets or combine heads and bodies.
 - **Change your look.** Adjust hair, beard, tattoos and body shape for Lucia and Jason.
 
@@ -123,7 +122,7 @@ Character swaps are experimental and can affect story scenes, so try them in a s
 | --- | --- |
 | **Overview** | Cash, strength, cardio, focus and the relationship between Lucia and Jason |
 | **Buckme** | Checking and savings balances |
-| **Armory** | Weapons in 3D, ammo, parts, finishes, camos and gold plating |
+| **Armory** | Weapons in 3D, special versions, ammo, parts, finishes, camos and gold plating |
 | **Unlocks** | Stats, shop clothing, pocket items, phone cases, the map and shooting range medals |
 | **Completion** | Collectibles, races, stunts and challenges from the 100% checklist |
 

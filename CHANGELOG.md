@@ -1,5 +1,46 @@
 # Marea changelog
 
+## 0.9.6
+
+**Uniforms, weapon versions and an unmarked SUV.** There are 50 new task force, military and police outfits. You can now choose which version of a weapon you add, and two builds by TheThunderkid are in.
+
+![Jason in LTF raid gear with helmet and vest, next to the list of LTF outfits](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/forces.webp)
+
+### 50 new uniforms
+
+- **LTF:** 11 outfits, from full raid gear with helmet and vest to a plain agent look.
+- **Tactical teams:** 12 outfits for the police of Capri, Vice-Dale and the counties of Kelly, Leonard, Lummox and Mariana.
+- **Coast Guard and Navy:** 16 outfits, including boat crews, pilots, combat gear and the Navy dress uniform.
+- **Police pilots, private security and Army** make up the other 11.
+- **For both characters:** 44 outfits for Jason and 6 for Lucia.
+- **Easy to find:** open **Wardrobe → Outfits → Forces**. The older SWAT, police and army outfits are there too.
+
+![Jason in the Navy dress uniform](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/navy.webp)
+
+### Choose your weapon version
+
+![Add weapons with the versions menu of the Hillinger M306 TMR open: the base version can be added, the Black Eagle Import is owned](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/weapon-versions.webp)
+
+- **Fixed:** if you only owned a special version, such as the **Black Eagle Import M306 TMR**, Marea said you already had the base weapon and you could not add it. Now you can.
+- **A versions menu:** in **Armory → Add weapons**, weapons with special versions have a small menu. Add the base version, a special one or both.
+- **One gun, all its versions:** a new version is added to the gun you have. You keep the others and switch between them under **Finishes**.
+- **Search by version:** type “black eagle” and you find the weapons that have it.
+
+Special versions need the **Experimental** switch.
+
+### By TheThunderkid
+
+![The Vapid Montagne in Add vehicle with the new Unmarked SUV version](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/unmarked-suv.webp)
+
+- **Unmarked SUV:** a new version of the Vapid Montagne with 149 parts. Find it in **Garage → Add vehicle**.
+- **Vicki, Biker:** Vicki in a biker jacket and dress pants, for Lucia. Find it in **Unlocks → Ped models** and search for “thunderkid”. Two small pieces of the original could not be included.
+
+### Good to know
+
+- **Not tested on a PS5 yet:** the new outfits, weapon versions and both builds passed our checks on a PC. Please tell us on [Discord](https://discord.gg/mhE7ta8Wx8) what you see in the game, and keep a separate backup.
+- **Switch on Experimental** for the new outfits and for Vicki.
+- **No 3D preview yet** for the Unmarked SUV and Vicki, Biker.
+
 ## 0.9.5
 
 **The big Wardrobe update.** Lucia and Jason have new 3D figures that move, with real hair, light and shadow. More than 2,300 pieces now show their own print, 183 clothes are new, and almost everything has a name you can search for. Outfits are also saved more reliably, and Marea looks harder for your PS5.
