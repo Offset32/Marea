@@ -1,5 +1,71 @@
 # Marea changelog
 
+## 0.9.5
+
+**The big Wardrobe update.** Lucia and Jason have new 3D figures that move, with real hair, light and shadow. More than 2,300 pieces now show their own print, 183 clothes are new, and almost everything has a name you can search for. Outfits are also saved more reliably, and Marea looks harder for your PS5.
+
+![Lucia in the new Wardrobe with a Vice City tank top: her outfit on the left, all clothes on the right](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/wardrobe-lucia.webp)
+
+### New Lucia and Jason
+
+- **New 3D figures:** smooth, detailed bodies without visible seams.
+- **They move like in the game:** put on a shirt, trousers, shoes or a hat and the figure plays the clothing shop animation that goes with it.
+- **Light and shadow:** new studio lighting, so clothes and faces look less flat. The Garage and Armory have it too.
+- **Hair with its real colors:** every hair color now comes from the game, and both start with brown hair. Long hair and pendants move a little.
+- **Hair and headwear fit together:** hair stays under hats, hoods and masks and off your glasses. Chains lie on top of shirts, not through them.
+- **Fixed:** the brown patches on Lucia’s temples, and the bare spot above the forehead on four of her hairstyles, such as **High Loose Bun & Wavy Framing**.
+
+![Lucia’s loose bun up close in the 3D Wardrobe](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/hair.webp)
+
+### Prints on your clothes
+
+![The back of a biker vest with a large patch, shown on Jason in 3D](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/prints.webp)
+
+- **What you pick is what you see:** more than 2,300 printed pieces from NPCs and missions now show their real print, both on the figure and on their card. Think of jerseys, band shirts, biker vests and caps.
+- **Shop clothes repaired:** some shop clothes showed only half of their pattern in 3D. That is fixed.
+- **Football helmets** now have their own 3D shape.
+
+### More clothes, and easy to find
+
+![Jason in an Adorn cross top and skeleton gloves, with a search for jerseys](https://raw.githubusercontent.com/Offset32/Marea/main/assets/readme/wardrobe-jason.webp)
+
+- **183 new printed clothes**, marked **Trial**.
+- **Police patches, badges, medical dressings and story clothes** you could not pick before.
+- **Real names:** more than 2,000 pieces are now named after their print or shape. Search for “chrome jeans”, “skeleton gloves” or “football helmet” and you find them.
+- **Special pieces:** a new filter that shows only the unusual items.
+- **Smarter search:** if a piece belongs to the other character, Marea says so and takes you there. Searching by hash works too, also when you type the letter O instead of a zero.
+
+### Your outfit on one screen
+
+- **The one-screen Wardrobe is back**, and it is the default again: your outfit on the left, the figure in the middle, all clothes on the right.
+- **Three layouts:** choose one screen, large 3D or a list with the icons at the top. Marea remembers your choice.
+- **Empty outfit** and **Empty all** clear your outfits so you can build new ones. You can undo it.
+- **Potato mode:** one button turns off lights, shadows and movement in every 3D view, for slower PCs.
+
+### Outfits that stay complete
+
+We looked closely at reports of clothes that went missing in the game, most often on Jason.
+
+- **Missing pieces after loading:** Marea now stores NPC pieces in a way that should also survive the first load after you start the game.
+- **NPC looks and outfits together:** outfit pieces were sometimes left out when a character also wore a full NPC look. They now get their place, and Marea tells you when there is no room left.
+- **Prints are checked:** we compared every printed piece in a saved file with the game’s own data. If another tool left out a print, changing that character’s outfits in Marea adds it.
+- **Items for both characters in one save** no longer get the same number.
+- **Already have an outfit with missing clothes?** Open the save in 0.9.5, save it again and send it to your PS5.
+
+### Finding your PS5
+
+- **A better search:** Marea calls several times, checks your whole home network and remembers where your PS5 was.
+- **Up-to-date details:** the address and system version of your PS5 are refreshed while Marea waits. An old address could stop a transfer before.
+- **Marea says what is in the way:** if the PS5 does not show up, you see the likely reason, such as a firewall, a VPN or a different network.
+- **A better log file:** `marea-log.txt` now covers pairing, the network, your changes and the whole transfer. Names, addresses, account numbers and keys are left out. If you ask for help, send us this file.
+
+### Good to know
+
+- **Not tested on a PS5 yet:** the outfit fixes, the new clothes and the new PS5 search passed our checks on a PC. Please tell us on [Discord](https://discord.gg/mhE7ta8Wx8) what you see in the game, and keep a separate backup.
+- **Room for NPC pieces:** the game has 23 places per character for these pieces, and about 11 are safe while you play. Don’t fill every outfit with them.
+- **3D is a guide.** Colors and fit can differ a little from the game. About 30 color and print combinations still have no visible print in 3D.
+- **First view:** Marea downloads a 3D piece the first time you look at it and then keeps it on your PC.
+
 ## 0.9.4
 
 **The biggest update to how Marea looks and works so far.** Garage, Armory and Wardrobe now open in 3D, with a clean list next to it. Every weapon can be viewed from all sides, there are 101 more car builds and liveries, and sending to your PS5 is more reliable.

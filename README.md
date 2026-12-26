@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.4">v0.9.4</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 299 MB &nbsp;·&nbsp; No installer</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.5">v0.9.5</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 314 MB &nbsp;·&nbsp; No installer</sub>
 </p>
 
 <p align="center">
@@ -31,18 +31,19 @@
   <img src="assets/readme/garage.webp" width="100%" alt="A red Truffade Thrax in Marea's 3D Garage with the paint palette open">
 </p>
 
-## New in 0.9.4
+## New in 0.9.5
 
 <p align="center">
-  <img src="assets/readme/armory.webp" width="100%" alt="A gold Duke 1922 with a suppressor in Marea's new 3D Armory">
+  <img src="assets/readme/prints.webp" width="49%" alt="The back of a biker vest with a large patch, shown on Jason in 3D">
+  <img src="assets/readme/hair.webp" width="49%" alt="Lucia's loose bun up close in Marea's 3D Wardrobe">
 </p>
 
-- **A new layout.** Garage, Armory and Wardrobe open in 3D with your own list beside it. Paint, finishes and clothes get the full screen, and **X** or **Esc** takes you back.
-- **Armory in 3D.** Turn 118 weapons around and see parts, finishes, camos and gold before you save.
-- **101 more builds and liveries**, plus 7 boats you can now add.
-- **Drag clothes off** the figure to remove them. Clothes and pieces share one view.
-- **Clear messages.** One panel shows what is wrong and what to do, and a log file helps us help you.
-- **More reliable sending** to your PS5, with an explanation when it stops at NW-102254-4.
+- **New Lucia and Jason.** Detailed 3D figures with moving hair, light, shadow and the game's own shop animations.
+- **Prints on your clothes.** More than 2,300 pieces from NPCs and missions show their real print, in 3D and on their card.
+- **183 new clothes**, plus police patches, badges and story pieces. Over 2,000 pieces have a name you can search for.
+- **One screen for your outfit.** The classic Wardrobe is back as the default, next to the 3D and list layouts.
+- **Outfits that stay complete.** Fixes for clothes that went missing in the game, most often on Jason.
+- **A better search for your PS5**, with the likely reason when it can't be found.
 
 And since 0.9.2, your saves are edited on your own PC:
 
@@ -68,11 +69,11 @@ First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps
 ## <a name="wardrobe"></a>Wardrobe
 
 <p align="center">
-  <img src="assets/readme/jason.webp" width="49%" alt="Jason in a red cap, green long sleeve top and hiking boots in the new Wardrobe">
-  <img src="assets/readme/clothes.webp" width="49%" alt="Lucia in the new Wardrobe, with what she wears on the left and all clothes on the right">
+  <img src="assets/readme/wardrobe-jason.webp" width="49%" alt="Jason in an Adorn cross top and skeleton gloves in the Wardrobe">
+  <img src="assets/readme/wardrobe-lucia.webp" width="49%" alt="Lucia in a Vice City tank top, with her outfit on the left and all clothes on the right">
 </p>
 
-- **Try it on in 3D.** Over **5,100 shop items** with their own fabric, prints and logos.
+- **Try it on in 3D.** Over **5,100 shop items** and **2,300 printed NPC pieces** with their own fabric, prints and logos.
 - **Start with a look.** **573 preset outfits**, including story and police sets.
 - **Borrow from anyone.** Take clothes from **2,377 NPCs**, as a full outfit or piece by piece.
 - **Keep your favorites.** Ten outfits per character in the game, and as many as you like in Marea.
