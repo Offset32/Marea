@@ -1,148 +1,129 @@
 <p align="center">
-  <a href="https://marea.offset32.com/"><img src="assets/readme/marea.svg" width="100%" alt="Marea, the GTA VI save editor"></a>
+  <a href="https://marea.offset32.com/"><img src="assets/neo/hero.webp" width="100%" alt="Introducing Marea Neo: a save editor for GTA VI, built for PS5 players"></a>
 </p>
 
 <p align="center">
-  <strong>A free GTA 6 save editor for PS5 story mode.</strong><br>
-  Dress Lucia and Jason, build cars in 3D and play as any character. Your saves are edited on your own PC.
+  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/neo/download-light.png"><img src="assets/neo/download-dark.png" width="226" alt="Download for Windows"></picture></a>
+  <a href="https://marea.offset32.com/#editor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/neo/try-light.png"><img src="assets/neo/try-dark.png" width="218" alt="Try it in your browser"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><img src="assets/readme/download.svg" width="164" alt="Download Marea for Windows"></a>
-  &nbsp;
-  <a href="https://offset32.com/media/marea-full.mp4?v=free"><img src="assets/readme/trailer.svg" width="138" alt="Watch the Marea trailer"></a>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v2.0.0">v2.0.0</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 57 MB &nbsp;·&nbsp; Free, no installer</sub>
 </p>
 
-<p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v0.9.6">v0.9.6</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 314 MB &nbsp;·&nbsp; No installer</sub>
-</p>
+<img src="assets/neo/garage.webp" width="100%" alt="A police Coquette D10 under the Marea neon sign in the Garage, with paint finishes on the right">
+
+Marea Neo is Marea rebuilt from the ground up. Open your story save, change it in live 3D and send it back to your PS5. Your save is edited on your own PC.
+
+<img src="assets/neo/workspaces.webp" width="100%" alt="Six workspaces: Character, Garage, Studio, Armory, Unlocks and Community">
 
 <p align="center">
   <a href="#start">Quick start</a> &nbsp;·&nbsp;
-  <a href="#wardrobe">Wardrobe</a> &nbsp;·&nbsp;
   <a href="#garage">Garage</a> &nbsp;·&nbsp;
-  <a href="#characters">Characters</a> &nbsp;·&nbsp;
+  <a href="#studio">Studio</a> &nbsp;·&nbsp;
+  <a href="#armory">Armory</a> &nbsp;·&nbsp;
+  <a href="#progress">Character and Unlocks</a> &nbsp;·&nbsp;
   <a href="#community">Community</a> &nbsp;·&nbsp;
-  <a href="#progress">Progress</a> &nbsp;·&nbsp;
-  <a href="#help">Help</a>
+  <a href="#help">Help</a> &nbsp;·&nbsp;
+  <a href="CHANGELOG.md">Changelog</a>
 </p>
 
-<p align="center">
-  <img src="assets/readme/garage.webp" width="100%" alt="A red Truffade Thrax in Marea's 3D Garage with the paint palette open">
-</p>
-
-## New in 0.9.6
-
-<p align="center">
-  <img src="assets/readme/forces.webp" width="49%" alt="Jason in LTF raid gear with helmet and vest, next to the list of LTF outfits">
-  <img src="assets/readme/weapon-versions.webp" width="49%" alt="Add weapons with the versions menu of the Hillinger M306 TMR open">
-</p>
-
-- **50 new uniforms.** LTF, tactical teams, Navy, Coast Guard, Army and police pilots, together under **Forces**.
-- **Choose your weapon version.** Add the base weapon, a special version or both. Owning a special version no longer blocks the base one.
-- **By TheThunderkid.** An unmarked Montagne SUV and a biker look for Vicki.
-
-New in 0.9.5: detailed 3D figures, real prints on your clothes and outfits that stay complete.
-
-And since 0.9.2, your saves are edited on your own PC:
-
-<p align="center">
-  <img src="assets/readme/local.svg" width="32%" alt="Edited on your PC: opening, editing and saving now happen inside Marea, not on a server">
-  <img src="assets/readme/offline.svg" width="32%" alt="SARC files work offline: open a decrypted save without internet, an account or a daily limit">
-  <img src="assets/readme/quick.svg" width="32%" alt="No more waiting: saves open and save in about a second, and an editing session never expires">
-</p>
-
-Read the [full changelog](CHANGELOG.md).
+<img src="assets/neo/rule.svg" width="100%" alt="">
 
 ## <a name="start"></a>Quick start
 
 1. **Make a spare save.** On your PS5, create an extra manual story save and leave your main one alone.
-2. **Run [Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe).** There is nothing to install.
-3. **Open your save.**
-   - **From your PS5:** choose **Get save from PS5** and sign in to GarlicSaves.
-   - **From your PC:** drop a decrypted `SARC` file on the window, or on the Marea icon.
-4. **Edit and save.** Choose **Save & send** for your PS5 or **Save changes** for a file. In the game, use **Load Game** and pick the edited slot.
+2. **Run [Marea.exe](https://github.com/Offset32/Marea/releases/latest/download/Marea.exe)** from a folder of its own. There is nothing to install.
+3. **Open your save.** Get it from your PS5 over your home network, or open a decrypted `SARC` file from your PC.
+4. **Edit and save,** then load that slot in the game with **Load Game**.
 
-First time? Follow the [step-by-step guide](https://marea.offset32.com/guides/ps5-saves/).
+First time? Follow the [PS5 guide](https://marea.offset32.com/guides/ps5-saves/). Already on Marea 0.9? Choose **Updates** in the app.
 
-## <a name="wardrobe"></a>Wardrobe
-
-<p align="center">
-  <img src="assets/readme/wardrobe-jason.webp" width="49%" alt="Jason in an Adorn cross top and skeleton gloves in the Wardrobe">
-  <img src="assets/readme/wardrobe-lucia.webp" width="49%" alt="Lucia in a Vice City tank top, with her outfit on the left and all clothes on the right">
-</p>
-
-- **Try it on in 3D.** Over **5,100 shop items** and **2,300 printed NPC pieces** with their own fabric, prints and logos.
-- **Start with a look.** **623 preset outfits**, including story, police, LTF, Navy and Coast Guard sets.
-- **Borrow from anyone.** Take clothes from **2,377 NPCs**, as a full outfit or piece by piece.
-- **Keep your favorites.** Ten outfits per character in the game, and as many as you like in Marea.
-
-[Build an outfit →](https://marea.offset32.com/guides/wardrobe/)
+<img src="assets/neo/rule.svg" width="100%" alt="">
 
 ## <a name="garage"></a>Garage
 
-<p align="center">
-  <img src="assets/readme/garage-list.webp" width="100%" alt="The new Garage with a list of vehicles and an orange Vapid Ganado in 3D">
+<img src="assets/neo/wheels.webp" width="100%" alt="Choosing wheels for a car in the 3D Garage">
+
+- **262 vehicles to add,** in more than 800 versions, including police and special builds.
+- **See every change in 3D.** 89 paint finishes, liveries, wheels and body parts, shown on the car before you save.
+- **Finish the details.** Custom plates, sirens, bulletproof glass and tires, and full fuel for the whole garage.
+
+[Garage guide →](https://marea.offset32.com/guides/garage/)
+
+<img src="assets/neo/rule.svg" width="100%" alt="">
+
+## <a name="studio"></a>Studio
+
+<p>
+  <img src="assets/neo/studio.webp" width="49.5%" alt="Lucia in a leather jacket in the Studio, with her outfit slots and clothes">
+  <img src="assets/neo/outfits.webp" width="49.5%" alt="Jason in a black shirt and jeans next to the ready-made outfits">
 </p>
 
-- **Add any of 262 vehicles:** cars, bikes, boats and aircraft, with police versions and special builds.
-- **Paint and tune in 3D.** Compare colors and parts before you save.
-- **Set the details.** Change the plate and radio station, refill the tank or make a car bulletproof.
+- **Dress in 3D.** Drag clothes on, or take a piece off with one click. Ten outfits per character.
+- **Start with a look.** More than 700 ready-made outfits, from everyday wear to LTF, SWAT and Coast Guard.
+- **Borrow from anyone.** Wear the clothes of NPCs, or play as one of more than 2,400 peds.
+- **Visit the Salon.** Hair, make-up, nails and over 1,400 tattoos, plus sliders for body shape.
 
-[Customize a vehicle →](https://marea.offset32.com/guides/garage/)
+[Studio guide →](https://marea.offset32.com/guides/wardrobe/)
 
-## <a name="characters"></a>Characters
+<img src="assets/neo/rule.svg" width="100%" alt="">
 
-<p align="center">
-  <img src="assets/readme/characters.webp" width="100%" alt="Character portraits in Marea with a search by name, role or ID">
+## <a name="armory"></a>Armory
+
+<p>
+  <img src="assets/neo/armory.webp" width="49.5%" alt="The weapons of a save in the Armory">
+  <img src="assets/neo/versions.webp" width="49.5%" alt="A gold Girardi ES9 with its special versions">
 </p>
 
-- **Play as someone else.** Choose from **4,648 character options**: story characters, police, crews, bosses and costumes.
-- **Build a creature.** Start with one of 72 presets or combine heads and bodies.
-- **Change your look.** Adjust hair, beard, tattoos and body shape for Lucia and Jason.
+- **Every weapon in 3D,** with its special versions side by side.
+- **Make it yours.** Attachments, finishes, camouflage and gold plating.
+- **Stay stocked.** Refill ammunition for Jason and Lucia.
 
-Character swaps are experimental and can affect story scenes, so try them in a spare save. **Restore Lucia** and **Restore Jason** bring the originals back.
+<img src="assets/neo/rule.svg" width="100%" alt="">
+
+## <a name="progress"></a>Character and Unlocks
+
+<p>
+  <img src="assets/neo/character.webp" width="49.5%" alt="Cash, Buckme balances and skills in Character">
+  <img src="assets/neo/unlocks.webp" width="49.5%" alt="Story progress and challenges in Unlocks">
+</p>
+
+- **Character:** cash, Buckme balances, strength, cardio, focus and the relationship between Lucia and Jason.
+- **Unlocks:** collectibles, challenges, the map, shop clothing, pocket items and phone cases.
+
+> [!WARNING]
+> **PS5 trophies are permanent.** Loading a save with edited progress can unlock trophies, and a backup can't undo that.
+
+<img src="assets/neo/rule.svg" width="100%" alt="">
 
 ## <a name="community"></a>Community
 
-<p align="center">
-  <img src="assets/readme/community.webp" width="49%" alt="Shared builds in Community with creator names, likes and a 3D preview">
-  <img src="assets/readme/xml.webp" width="49%" alt="The outfit XML window with import and export options">
+<p>
+  <img src="assets/neo/community.webp" width="49.5%" alt="A shared outfit and a shared car together in Community">
+  <img src="assets/neo/community-cars.webp" width="49.5%" alt="Shared cars in Community">
 </p>
 
-- **Share a build, not your save.** Post a car or outfit. Your save file and plate text stay with you.
-- **Find something new.** Browse, like and preview builds, then add one to your save.
-- **Swap files.** Import and export XML, including compatible Thunderkid files.
+- **Share a build, not your save.** Post a car or outfit. Your save file stays with you.
+- **Try before you add.** See a shared build in 3D, then put it in your save.
+- **Swap outfit files.** Import and export outfits as XML, including compatible Thunderkid files.
 
 [How sharing works →](https://marea.offset32.com/guides/community-xml/)
 
-## <a name="progress"></a>Money, skills and progress
-
-| | |
-| --- | --- |
-| **Overview** | Cash, strength, cardio, focus and the relationship between Lucia and Jason |
-| **Buckme** | Checking and savings balances |
-| **Armory** | Weapons in 3D, special versions, ammo, parts, finishes, camos and gold plating |
-| **Unlocks** | Stats, shop clothing, pocket items, phone cases, the map and shooting range medals |
-| **Completion** | Collectibles, races, stunts and challenges from the 100% checklist |
-
-> [!WARNING]
-> **PS5 trophies are permanent.** Loading a save with completion, map or shooting range edits can unlock trophies, and a backup can't undo that.
-
-[See all screenshots →](https://marea.offset32.com/#gallery)
+<img src="assets/neo/rule.svg" width="100%" alt="">
 
 ## <a name="help"></a>Good to know
 
 <details>
-<summary><strong>What still needs internet?</strong></summary>
+<summary><strong>What needs internet?</strong></summary>
 
 <br>
-
-Decrypted SARC files need no connection at all. These parts go online:
 
 - **PS5 saves:** GarlicSaves unlocks your save and locks it again after editing. It is a separate service with its own account and limits.
 - **3D models:** Marea downloads each one the first time you view it and keeps it on your PC.
 - **Community and updates.**
+
+Editing a decrypted `SARC` file happens on your PC.
 
 </details>
 
@@ -151,16 +132,25 @@ Decrypted SARC files need no connection at all. These parts go online:
 
 <br>
 
-Marea makes a backup in **Marea files**, next to the app, each time it changes a file. Keep your own copy as well. The same folder holds `marea-log.txt`, which helps us find out what went wrong. It leaves out your name, addresses, account numbers and keys. Marea is for single-player story saves only and does not touch GTA Online.
+Marea makes a backup in **Marea files**, next to the app, before it changes a file. Keep your own copy as well, and check a changed save in the game before you replace your original. Marea is for single-player story saves and does not touch GTA Online.
 
 </details>
 
 <details>
-<summary><strong>How do I update?</strong></summary>
+<summary><strong>I use Marea 0.9. What happens when I update?</strong></summary>
 
 <br>
 
-Choose **Updates** on the opening screen. Marea checks the download and keeps a copy of your previous version.
+Marea Neo takes the place of your `Marea.exe`, and your backups in **Marea files** stay. Your old version is kept beside it as `Marea.exe.v0.9.6.bak` (with your own version number). To go back, rename it to `Marea.exe`. A few 0.9 features are not in Neo yet: see the [changelog](CHANGELOG.md#not-in-neo-yet).
+
+</details>
+
+<details>
+<summary><strong>Marea does not open</strong></summary>
+
+<br>
+
+Marea Neo needs Microsoft Edge WebView2, which is part of Windows 11 and most Windows 10 PCs. If it is missing, install the [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) from Microsoft and start Marea again.
 
 </details>
 
@@ -173,17 +163,17 @@ Yes, because the app is not signed. Only download Marea from the links on this p
 
 </details>
 
-Still stuck? Ask on [Discord](https://discord.gg/mhE7ta8Wx8) or [report an issue](https://github.com/Offset32/Marea/issues).
+Still stuck? Choose **Problem? Show the log** on the home screen, then ask on [Discord](https://discord.gg/mhE7ta8Wx8) or [report an issue](https://github.com/Offset32/Marea/issues).
 
----
+<img src="assets/neo/horizon.webp" width="100%" alt="">
 
 <p align="center">
-  <a href="https://offset32.com/"><img src="assets/readme/offset32.svg" width="36" alt="Offset32"></a><br>
   <strong>Marea by <a href="https://offset32.com/">Offset32</a></strong><br>
   <a href="https://marea.offset32.com/">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Offset32/Marea">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Offset32/Marea/releases">Releases</a> &nbsp;·&nbsp;
   <a href="https://radicle.network/nodes/oak.radicle.garden/rad:z31MKzPAarA2ghZnyzCDN5tLsHvT1">Radicle</a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/mhE7ta8Wx8">Discord</a>
+  <a href="https://discord.gg/mhE7ta8Wx8">Discord</a> &nbsp;·&nbsp;
+  <a href="THIRD-PARTY-NOTICES.txt">Third-party notices</a>
 </p>
 
 <p align="center"><sub>

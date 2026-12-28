@@ -1,5 +1,59 @@
 # Marea changelog
 
+## 2.0.0
+
+**Introducing Marea Neo.** Marea is rebuilt from the ground up: a new design, live 3D in every workspace, and a download of 57 MB instead of 314 MB.
+
+![A police Coquette D10 under the Marea neon sign in the new Garage](https://raw.githubusercontent.com/Offset32/Marea/main/assets/neo/garage.webp)
+
+### Garage
+
+- **A real garage.** Your cars roll in under the neon sign, and paint, liveries, wheels and parts show on the car as you pick them.
+- **More to choose.** 89 paint finishes, wheels in 3D, custom license plates and more than 800 vehicle versions.
+- **Full fuel** for every vehicle with one button.
+
+### Studio
+
+![Lucia in a leather jacket, with her outfit slots on the left and clothes on the right](https://raw.githubusercontent.com/Offset32/Marea/main/assets/neo/studio.webp)
+
+- **Drag and drop.** Drag clothes onto the figure, or take a piece off with one click. All ten outfits sit beside the figure.
+- **The Salon.** Hair, make-up, nails and tattoos in 3D, including those of NPCs.
+- **Peds.** Play as one of more than 2,400 characters from the game, or wear their clothes.
+- **Hashes.** Show, copy and search the game's own item IDs.
+
+### Armory
+
+![A gold Girardi ES9 with its special versions](https://raw.githubusercontent.com/Offset32/Marea/main/assets/neo/versions.webp)
+
+- **Special versions side by side,** with parts, finishes, camouflage and ammo one click away.
+- **Experimental:** put your own parts and finishes on a special version.
+
+### Unlocks and Community
+
+- **Everything on one screen:** collectibles, challenges, the map, shop clothing, pockets and phone cases.
+- **Try shared builds together.** See a shared outfit next to a shared car, then add either one to your save.
+
+![A shared outfit and a shared car together in Community](https://raw.githubusercontent.com/Offset32/Marea/main/assets/neo/community.webp)
+
+### Updating from 0.9
+
+- Choose **Updates** in Marea. Your backups in **Marea files** stay where they are.
+- Your old version is kept next to the new one, as `Marea.exe.v0.9.6.bak`. To go back, rename it to `Marea.exe`.
+- Marea Neo needs **Microsoft Edge WebView2**, which is part of Windows 11 and most Windows 10 PCs.
+
+### Not in Neo yet
+
+- Creatures.
+- Outfits you saved inside Marea 0.9. They stay on your PC, but Neo doesn't show them. Outfits in your game save are there.
+- Separate beards, the mask wheel, the car radio and vehicle XML files.
+
+Need one of these today? Keep a copy of [0.9.6](https://github.com/Offset32/Marea/releases/tag/v0.9.6).
+
+### Good to know
+
+- **Keep your own backup** and try changes on a spare save first. Not every option has been checked in the game on a PS5.
+- **Trophies are permanent.** Loading a save with edited progress can unlock them.
+
 ## 0.9.6
 
 **Uniforms, weapon versions and an unmarked SUV.** There are 50 new task force, military and police outfits. You can now choose which version of a weapon you add, and two builds by TheThunderkid are in.
