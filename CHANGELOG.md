@@ -1,5 +1,35 @@
 # Marea changelog
 
+## 2.0.1
+
+**Studio overhaul, Creatures, My outfits, SG2 Share, duplicate vehicles and the Marshall APC turret.** This update brings back the missing Marea 0.9 Studio features, adds full hex/hash search and Save Garage SG2 codes, fixes early-story save edge cases and adds live 3D weaponized turret previews in the Garage.
+
+### Studio
+
+- **Full clothing catalog & Designs:** Shop, Trials and all 24,000+ Mission & NPC pieces are visible by default, grouped into Designs with inline variant and wear-state pickers, Grid / List view toggle, a merged **NPC outfits** toggle, an expandable category bar and head-to-toe sorting.
+- **Chains, Masks, Badges, Beards & Creatures:** Dedicated **Chains** (570+ chains and pendants, including 3 experimental archive chains), **Masks** and **Badges** categories, Jason's 36 barber beards and all 72 3D Creature presets plus the 5-slot creature mixer.
+- **My outfits & Community carry-over:** Local saved outfits are back across all saves using stable 32-bit game hashes (auto-remapping retired 0.9 IDs and flagging slots that exceed the game's 23-entry NPC draw cache). Carry individual pieces or full outfits between Community and your own slots.
+- **Unified Share hub:** Replace **Import XML** with **Share** for Save Garage **SG2 codes** (import/export), **XML** outfit import/export and **Community** publishing.
+- **Full hex search & 1-click hash copying:** Search any item by `0x` hex, decimal, wear state or `#ID` (accepting `O` for `0` and allowing unlisted 32-bit custom hex items), copy any single hash or an entire outfit's hashes with one click, and view clean non-overlapping status notices in the footer.
+
+### Garage
+
+- **Multiple versions of the same vehicle:** Add multiple copies or trims of the same car model (for example a Standard Granger alongside Police, Sheriff or Unmarked Grangers), each with its own GUID, save key, serial and plate.
+- **Vapid Marshall · APC Missiles & rockets (experimental):** New monster truck build fitted with the APC rear missiles & rockets turret (`0x7D49571E`) in the truck bed.
+- **Live 3D turret previews:** Mounted turrets now render in the 3D Garage bay for the Marshall turret, APC, Patriot, Brigade and Buzzard weaponized builds.
+- **Cleaner vehicle browser:** Inline version pickers in **Garage → Add a vehicle**.
+
+### Saves & quality of life
+
+- **Local SARC export & Chives folders:** Export a decrypted `SARC` copy directly from the editor footer without sending to PS5, and open Chives decrypted `sdimg_SAVEDATASARCxxxx` folders directly.
+- **Early-story save fixes:** Fixed saving after clearing **Worn now**, replacing your only owned street vehicle in one save, restricting **Full fuel** to owned vehicles and showing clearer early-story Buckme bank limits.
+- **Tactile UI click sounds** (with mute toggle in the titlebar) and tuned **Potato mode** visuals.
+
+### Good to know
+
+- **Keep your own backup** and test experimental builds (such as the Marshall APC turret and archive chains) on a spare save first.
+- **Trophies are permanent.** Loading a save with edited progress can unlock them.
+
 ## 2.0.0
 
 **Introducing Marea Neo.** Marea is rebuilt from the ground up: a new design, live 3D in every workspace, and a download of 57 MB instead of 314 MB.

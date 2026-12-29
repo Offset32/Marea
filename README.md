@@ -2,11 +2,10 @@
 
 <p align="center">
   <a href="https://github.com/Offset32/Marea/releases/latest/download/Marea.exe"><picture><source media="(prefers-color-scheme: light)" srcset="assets/neo/download-light.png"><img src="assets/neo/download-dark.png" width="226" alt="Download for Windows"></picture></a>
-  <a href="https://marea.offset32.com/#editor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/neo/try-light.png"><img src="assets/neo/try-dark.png" width="218" alt="Try it in your browser"></picture></a>
 </p>
 
 <p align="center">
-  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v2.0.0">v2.0.0</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 57 MB &nbsp;·&nbsp; Free, no installer</sub>
+  <sub><a href="https://github.com/Offset32/Marea/releases/tag/v2.0.1">v2.0.1</a> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 71 MB &nbsp;·&nbsp; Free, no installer</sub>
 </p>
 
 <p align="center">Open your story save, change it in live 3D and send it back to your PS5.<br>Your save is edited on your own PC.</p>
@@ -18,10 +17,10 @@
 <table>
 <tr>
 <td width="50%" valign="top"><img src="assets/neo/character.webp" alt="Cash, Buckme balances and skills"><br><strong>Character</strong><br>Cash, Buckme balances, skills and the relationship between Lucia and Jason.</td>
-<td width="50%" valign="top"><img src="assets/neo/studio.webp" alt="Lucia in a leather jacket in the Studio"><br><strong>Studio</strong><br>Clothes, 700+ ready-made outfits, 2,400+ peds, hair and tattoos.</td>
+<td width="50%" valign="top"><img src="assets/neo/studio.webp" alt="Lucia in a leather jacket in the Studio"><br><strong>Studio</strong><br>24,000+ clothes, chains, masks, 72 creatures, beards, My outfits, SG2 &amp; XML sharing, hair and tattoos.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="assets/neo/wheels.webp" alt="Choosing wheels in the Garage"><br><strong>Garage</strong><br>262 vehicles, 89 paint finishes, liveries, wheels, parts and plates.</td>
+<td width="50%" valign="top"><img src="assets/neo/wheels.webp" alt="Choosing wheels in the Garage"><br><strong>Garage</strong><br>262 vehicles, multiple copies of any model, 89 paint finishes, liveries, wheels, weaponized mounts and plates.</td>
 <td width="50%" valign="top"><img src="assets/neo/versions.webp" alt="A gold Girardi ES9 and its special versions"><br><strong>Armory</strong><br>Special versions, attachments, finishes, camouflage and ammo.</td>
 </tr>
 <tr>
@@ -71,7 +70,7 @@ Marea makes a backup in **Marea files**, next to the app, before it changes a fi
 
 <br>
 
-Marea Neo takes the place of your `Marea.exe`, and your backups in **Marea files** stay. Your old version is kept beside it as `Marea.exe.v0.9.6.bak` (with your own version number). To go back, rename it to `Marea.exe`. A few 0.9 features are not in Neo yet: see the [changelog](CHANGELOG.md#not-in-neo-yet).
+Marea Neo takes the place of your `Marea.exe`, and your backups and local saved outfits in **Marea files** stay. Your old version is kept beside it as `Marea.exe.v0.9.6.bak` (with your own version number). To go back, rename it to `Marea.exe`. See the [changelog](CHANGELOG.md) for everything new in 2.0.1.
 
 </details>
 
